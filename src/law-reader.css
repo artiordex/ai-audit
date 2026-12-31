@@ -1,0 +1,208 @@
+.law-reader {
+  --reader-blue:#3655d8;
+  --reader-ink:#22344d;
+  --reader-muted:#61718a;
+  --reader-line:#e1e7ef;
+  display:grid;
+  gap:17px;
+  min-width:0;
+  color:var(--reader-ink);
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+  font-family:Pretendard,"Malgun Gothic",system-ui,sans-serif;
+}
+.law-reader .law-reader-source {
+  border:1px solid var(--reader-line);
+  padding:19px 20px;
+  border-radius:13px;
+  background:#fff;
+}
+.law-reader .law-reader-source-head {
+  display:flex;
+  align-items:center;
+  flex-wrap:wrap;
+  gap:11px;
+}
+.law-reader .law-reader-source-icon {
+  background:#edf1ff;
+  color:var(--reader-blue);
+  display:grid;
+  place-items:center;
+  border-radius:11px;
+  width:43px;
+  height:43px;
+  flex:none;
+}
+.law-reader .law-reader-source-head h2 {font-size:16px;font-weight:730;margin:0 0 3px}
+.law-reader .law-reader-origin {font-size:13px;color:var(--reader-muted);line-height:1.45}
+.law-reader .law-reader-status{display:block;width:fit-content;margin-top:5px;border-radius:6px;background:#edf2fc;color:#3657a5;padding:3px 7px;font-size:12px;font-weight:650}
+.law-reader .law-reader-status[data-edition-status=ambiguous]{background:#fff3e2;color:#805922}
+.law-reader .law-reader-successors{display:grid;gap:7px;margin-top:15px;border-top:1px solid var(--reader-line);padding-top:13px}
+.law-reader .law-reader-successors h3{font-size:14px}
+.law-reader .law-reader-successors a{display:flex;justify-content:space-between;align-items:center;gap:8px;color:#3456c0;text-decoration:none;background:#f5f8ff;padding:8px 10px;border-radius:7px;font-size:13px;font-weight:650;min-height:44px}
+.law-reader .law-reader-successors a small{display:block;font-size:12px;color:var(--reader-muted);font-weight:500}
+.law-reader .law-reader-successors a svg{flex:none}
+.law-reader .law-reader-successors p{font-size:12px;color:var(--reader-muted);line-height:1.5}
+.law-reader .law-reader-link {
+  min-height:38px;
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  gap:7px;
+  border:1px solid #c9d6fa;
+  color:#304ec6;
+  background:#f6f8ff;
+  padding:8px 12px;
+  margin-left:auto;
+  border-radius:8px;
+  text-decoration:none;
+  font-size:13.5px;
+  font-weight:650;
+}
+.law-reader .law-reader-link:hover {background:#eaf0ff;border-color:#9cafef}
+.law-reader .law-reader-facts {
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(min(100%,120px),1fr));
+  gap:14px 18px;
+  border-top:1px solid var(--reader-line);
+  margin-top:18px;
+  padding-top:15px;
+}
+.law-reader .law-reader-facts div {min-width:0}
+.law-reader .law-reader-facts dt {font-size:12px;color:var(--reader-muted);margin:0 0 5px;font-weight:530}
+.law-reader .law-reader-facts dd {font-size:14px;font-weight:620;color:var(--reader-ink);margin:0;font-variant-numeric:tabular-nums}
+.law-reader .law-reader-missing-link {font-size:13px;margin-top:13px;color:#9a671f}
+
+.law-reader .law-reader-title {display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 13px;margin-top:7px}
+.law-reader .law-reader-title h2 {font-size:23px;letter-spacing:-.045em;line-height:1.35;font-weight:760;color:var(--reader-ink);scroll-margin-top:20px}
+.law-reader .law-reader-title span {font-size:13px;color:var(--reader-muted);font-weight:570}
+.law-reader .law-reader-intro {font-size:15.5px;line-height:1.75;color:#465970;margin-top:-5px}
+.law-reader .law-reader-notice {
+  display:flex;
+  align-items:flex-start;
+  gap:9px;
+  padding:12px 14px;
+  background:#f2f6ff;
+  border:1px solid #dfe7fe;
+  border-radius:9px;
+  color:#3452ba;
+}
+.law-reader .law-reader-notice svg {flex:none;margin-top:2px}
+.law-reader .law-reader-notice p {font-size:13.5px;line-height:1.65;color:#425a90}
+.law-reader .law-reader-index {display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0}
+.law-reader .law-reader-index button {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  width:auto;
+  height:auto;
+  min-height:34px;
+  max-width:100%;
+  padding:7px 11px;
+  margin:0;
+  text-align:center;
+  line-height:1.35;
+  border-radius:7px;
+  border:1px solid #d8e1f1;
+  background:#fff;
+  color:#48618b;
+  font-size:13px;
+  font-weight:620;
+}
+.law-reader .law-reader-index button:hover {background:#eef3ff;border-color:#b5c5f6;color:var(--reader-blue)}
+.law-reader .law-reader-groups {display:grid;gap:19px}
+.law-reader .law-reader-group {
+  min-width:0;
+  border:1px solid var(--reader-line);
+  background:#fff;
+  border-radius:13px;
+}
+.law-reader .law-reader-group-heading {
+  display:flex;
+  align-items:baseline;
+  flex-wrap:wrap;
+  gap:7px 11px;
+  padding:15px 19px;
+  margin:0;
+  border-bottom:1px solid var(--reader-line);
+  border-radius:12px 12px 0 0;
+  background:#f8faff;
+  color:var(--reader-ink);
+  font-size:17px;
+  line-height:1.5;
+  font-weight:720;
+  scroll-margin-top:18px;
+}
+.law-reader .law-reader-article {color:var(--reader-blue);font-size:14px;font-weight:750}
+.law-reader .law-reader-group-name {flex:1 1 auto;min-width:0}
+.law-reader .law-reader-group-heading small {font-size:12px;color:var(--reader-muted);font-weight:540;margin-left:auto;white-space:nowrap}
+.law-reader .law-reader-question {border-bottom:1px solid var(--reader-line);min-width:0}
+.law-reader .law-reader-question:last-child {border-bottom:none}
+.law-reader .law-reader-question summary {
+  list-style:none;
+  display:flex;
+  align-items:flex-start;
+  gap:16px;
+  justify-content:space-between;
+  padding:17px 20px;
+  cursor:pointer;
+}
+.law-reader .law-reader-question summary::-webkit-details-marker {display:none}
+.law-reader .law-reader-question summary:hover {background:#f8faff}
+.law-reader .law-reader-question:last-child:not([open]) summary {border-radius:0 0 12px 12px}
+.law-reader .law-reader-question-main {display:grid;min-width:0;gap:6px;flex:1}
+.law-reader .law-reader-question-article {color:#677895;font-size:12px;font-weight:610}
+.law-reader .law-reader-question-text {font-size:16px;line-height:1.6;font-weight:640;color:var(--reader-ink)}
+.law-reader .law-reader-question-meta {display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin-top:2px}
+.law-reader .law-reader-question-meta>span {padding:3px 7px;border-radius:5px;font-size:12px;line-height:1.35;font-weight:600}
+.law-reader .law-reader-tag {background:#edf2f9;color:#4d6284}
+.law-reader .law-reader-priority {background:#f0f3f7;color:#596b82}
+.law-reader .law-reader-priority.high {background:#fff0e9;color:#a95032}
+.law-reader .law-reader-priority.medium {background:#fff5df;color:#8c631c}
+.law-reader .law-reader-chevron {flex:none;margin-top:22px;color:#6b7f9f;transition:transform .16s}
+.law-reader .law-reader-question[open] .law-reader-chevron {transform:rotate(180deg);color:var(--reader-blue)}
+.law-reader .law-reader-answer {
+  display:grid;
+  gap:7px;
+  margin:0 20px 18px;
+  padding:14px 17px;
+  background:#f5f7fc;
+  border-left:3px solid #829cf0;
+  border-radius:0 8px 8px 0;
+}
+.law-reader .law-reader-answer strong {font-size:13px;font-weight:700;color:#4460bb}
+.law-reader .law-reader-answer p {font-size:15px;color:#42536b;line-height:1.75}
+.law-reader .law-reader-criterion {font-size:11.5px;color:#697c98;font-variant-numeric:tabular-nums}
+.law-reader .law-reader-empty {
+  display:flex;
+  align-items:flex-start;
+  gap:14px;
+  padding:22px;
+  border:1px solid #dfe7f6;
+  border-radius:12px;
+  background:#f7f9fe;
+  color:#516dc5;
+}
+.law-reader .law-reader-empty svg {flex:none}
+.law-reader .law-reader-empty h3 {font-size:16px;color:var(--reader-ink);font-weight:680;line-height:1.5}
+.law-reader .law-reader-empty p {margin-top:8px;font-size:14px;line-height:1.7;color:#536680}
+.law-reader .law-reader-empty a {display:inline-flex;align-items:center;gap:6px;margin-top:13px;color:var(--reader-blue);font-size:13.5px;font-weight:650;text-decoration:none}
+.law-reader .law-reader-empty a:hover {text-decoration:underline}
+
+@media(max-width:680px) {
+  .law-reader {gap:14px}
+  .law-reader .law-reader-source {padding:15px}
+  .law-reader .law-reader-source-head {gap:9px}
+  .law-reader .law-reader-link {margin-left:0;width:100%}
+  .law-reader .law-reader-title h2 {font-size:20px}
+  .law-reader .law-reader-intro {font-size:14.5px}
+  .law-reader .law-reader-group-heading {padding:12px 13px;font-size:16px}
+  .law-reader .law-reader-question summary {padding:14px 13px;gap:9px}
+  .law-reader .law-reader-question-text {font-size:15px}
+  .law-reader .law-reader-answer {margin:0 13px 14px;padding:12px 13px}
+  .law-reader .law-reader-answer p {font-size:14px}
+  .law-reader .law-reader-empty {padding:16px}
+}
+@media(prefers-reduced-motion:reduce) {
+  .law-reader .law-reader-chevron {transition:none}
+}

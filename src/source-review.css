@@ -1,0 +1,22 @@
+.source-review-badge {
+  display:inline-block;
+  max-width:100%;
+  width:fit-content;
+  padding:4px 8px;
+  border-radius:6px;
+  background:#fff5e1;
+  color:#805a21;
+  font-size:12px;
+  line-height:1.45;
+  font-weight:650;
+  white-space:normal;
+  overflow-wrap:anywhere;
+}
+.source-review-badge[data-review=unverified] {background:#fcece9;color:#924b38}
+.find-card>.source-review-badge {margin:8px 0 0}
+.read-source-review {padding:12px 15px;background:#fffaf1;border:1px solid #ebdfc6;border-radius:10px;margin:12px 0 0}
+.read-source-review p,.read-period .source-timing-note {margin:5px 0 0;color:#705d3e;font-size:13px;line-height:1.6}
+.read-period .source-timing-note {font-weight:500;white-space:normal;overflow-wrap:anywhere;flex-basis:100%}
+.impact-detail .source-review-note {font-size:13px;color:#705d3e;margin:5px 0 0;line-height:1.6}
+.agenda-record .source-review-badge {margin-top:3px;color:#805a21}
+.agenda-record .source-review-badge[data-review=unverified] {color:#924b38}

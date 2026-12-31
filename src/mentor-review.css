@@ -1,0 +1,65 @@
+.mentor-review-controls {
+  margin-top:12px;
+  padding:14px 17px;
+  border:1px solid #dfe7f2;
+  border-radius:14px;
+  background:#f4f7fb;
+}
+.mentor-review-controls .mentor-personal-head>span {display:flex;align-items:center;gap:6px}
+.mentor-review-controls .mentor-personal-head svg {color:#536bc6}
+.mentor-review-controls>p {margin-top:5px;font-size:12.5px;line-height:1.65;color:#586a83;word-break:keep-all}
+.mentor-review-controls .mentor-personal-prompts {margin-top:11px}
+.mentor-review-controls .mentor-personal-prompts button {flex-basis:190px}
+.mentor-review-answer>h2 {display:flex;align-items:center;gap:8px;font-size:21px;margin-bottom:12px}
+.mentor-review-answer>h2 svg {color:#425eea;flex:none}
+.mentor-review-answer .mentor-empty>a {
+  display:inline-flex;align-items:center;gap:4px;margin-top:9px;font-size:13px;color:#3d55bc;font-weight:650;
+}
+.mentor-review-item {
+  margin:12px 0;
+  padding:17px 19px;
+  border:1px solid #dfe6f2;
+  border-radius:15px;
+  min-width:0;
+}
+.mentor-review-meta {display:flex;flex-wrap:wrap;gap:5px 9px;color:#59719d;font-size:12px;font-weight:650}
+.mentor-review-item h3 {font-size:18px;line-height:1.5;margin:5px 0}
+.mentor-review-item h3>a {color:#294374;text-decoration:none}
+.mentor-review-date {font-size:12.5px;color:#63728d;margin:0}
+.mentor-review-tasks {padding:0;margin:13px 0 0;display:grid;gap:8px;list-style:none}
+.mentor-review-task {
+  background:#f6f8fc;
+  border-radius:9px;
+  padding:10px 12px;
+  color:#485b77;
+  overflow-wrap:anywhere;
+  word-break:keep-all;
+}
+.mentor-review-task>div {display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin-bottom:5px}
+.mentor-review-task b {
+  padding:3px 6px;
+  border-radius:5px;
+  background:#e9efff;
+  color:#3b56b7;
+  font-size:12px;
+  font-weight:650;
+}
+.mentor-review-task>div>span {font-size:12px;color:#637498}
+.mentor-review-task p {font-size:13px;line-height:1.65;margin:3px 0}
+.mentor-review-answer .mentor-note {font-size:13px;color:#606f88;margin:10px 0 3px}
+.mentor-review-manage {
+  display:inline-flex;
+  align-items:center;
+  gap:5px;
+  margin-top:12px;
+  color:#3d55bc;
+  font-size:14px;
+  font-weight:670;
+}
+@media(max-width:620px) {
+  .mentor-review-controls {padding:12px}
+  .mentor-review-answer>h2 {font-size:18px}
+  .mentor-review-item {padding:13px}
+  .mentor-review-item h3 {font-size:16px}
+  .mentor-review-task {padding:9px}
+}

@@ -1,0 +1,81 @@
+.source-directory {
+  padding-top:25px;
+  color:#1d2b43;
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+  font-variant-numeric:tabular-nums;
+}
+.sd-heading,.sd-dart {display:flex;align-items:center;justify-content:space-between;gap:12px 24px;flex-wrap:wrap}
+.sd-heading {margin-bottom:19px}
+.sd-heading h1 {margin:3px 0 7px;font-size:clamp(27px,3.3vw,36px);font-weight:780;letter-spacing:-.05em;line-height:1.2}
+.sd-heading p {font-size:15px}
+.sd-heading strong {color:#3454bd}
+.source-directory a {
+  display:inline-flex;align-items:center;justify-content:center;gap:5px;
+  min-height:42px;font-weight:650;white-space:nowrap;
+  color:#3455bf;text-decoration:none;border-radius:10px;
+}
+.source-directory a:hover {text-decoration:underline;text-underline-offset:3px}
+.source-directory a svg {color:inherit}
+.sd-list {border:1px solid #dfe5ee;border-radius:17px;overflow:hidden}
+.sd-list table {font-size:14px;line-height:1.45}
+.sd-list :is(th,td) {border:0;white-space:normal;padding:15px 19px}
+.sd-list thead th {padding-block:12px;color:#526580;background:#f6f8fc}
+.sd-list tbody tr {border-top:1px solid #e7ecf4}
+.sd-list tbody th {font-size:16px;font-weight:700;color:#223552;background:transparent}
+.sd-list :is(th,td):last-child {text-align:right}
+.sd-list thead th:first-child {width:24%}
+.sd-list thead th:nth-child(3) {width:23%}
+.sd-list thead th:last-child {width:135px}
+.sd-list small {display:block;margin-top:2px;font-size:13px;font-weight:500;letter-spacing:0;color:#5f7087}
+.sd-list a {background:#f0f4ff;min-width:93px;padding-inline:11px}
+.sd-list a:hover {background:#e4ebff}
+.sd-types {display:flex;flex-wrap:wrap;gap:5px}
+.sd-types span {padding:5px 9px;border-radius:7px;font-size:13px;font-weight:640;color:#3457bc;background:#ebf1ff}
+.sd-types [data-kind=benefit] {color:#895703;background:#fff4d7}
+.sd-types [data-kind=policy] {color:#11745f;background:#e2f8ed}
+.sd-types [data-kind=law] {color:#7745bc;background:#f4edff}
+.sd-check span {display:none}
+.sd-check small {color:#875012;font-weight:600;letter-spacing:inherit}
+.sd-note {display:flex;gap:7px;align-items:flex-start;margin:12px 3px 0;color:#596d8a}
+.sd-note svg {margin-top:2px}
+.sd-note p {font-size:13px;line-height:1.6}
+
+.sd-dart {margin-top:26px;background:#f4f7ff;border:1px solid #dce5fb;border-radius:17px;padding:22px}
+.sd-dart>div {flex:1 1 470px}
+.sd-dart h2 {display:flex;gap:7px;align-items:baseline;font-size:18px;line-height:1.4}
+.sd-dart h2 svg {align-self:flex-start;margin-top:2px;color:#3d5dd2}
+.sd-reports {display:flex;flex-wrap:wrap;gap:3px 18px;margin:11px 0 6px;color:#344d76}
+.sd-dart a {padding-inline:15px;border:1px solid #ccd9f7;background:white}
+.sd-scope {margin-top:21px}
+.sd-scope summary {font-size:15px;line-height:1.4;color:#354866;font-weight:650;padding-block:12px}
+.sd-scope summary:hover {color:#3455bf}
+.sd-scope h2 {margin:17px 0 5px;font-size:16px}
+.sd-scope dl {margin:12px 0;border-top:1px solid #e4eaf4}
+.sd-scope dl>div {display:grid;grid-template-columns:155px 1fr;gap:3px 12px;padding:12px 0;border-bottom:1px solid #e4eaf4;line-height:1.5}
+.sd-scope dt {font-weight:650}
+.sd-scope dd {color:#526078}
+.sd-scope p+p {margin-top:5px}
+
+@media(max-width:760px) {
+  .source-directory {padding-top:15px}
+  .sd-heading {gap:3px 12px;margin-bottom:11px}
+  .sd-heading p {font-size:14px}
+  .sd-list table,.sd-list tbody {display:block}
+  .sd-list thead {position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+  .sd-list tbody tr {display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:9px;padding:15px}
+  .sd-list tbody tr:first-child {border-top:0}
+  .sd-list :is(th,td) {padding:0}
+  .sd-list td {grid-column:1/-1}
+  .sd-list td:last-child {grid-area:1/2}
+  .sd-list a {min-width:80px;padding-inline:8px;font-size:13px}
+  .sd-types span {font-size:12px;padding:4px 7px}
+  .sd-check {font-size:13px}
+  .sd-check span {display:inline;margin-right:4px}
+  .sd-note {margin:10px 0 0}
+  .sd-dart {margin-top:20px;padding:16px}
+  .sd-dart h2 {font-size:16px}
+  .sd-dart p {font-size:13px}
+  .sd-scope {margin-top:12px}
+  .sd-scope dl>div {grid-template-columns:1fr}
+}

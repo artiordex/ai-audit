@@ -1,0 +1,88 @@
+:root {
+  color-scheme: light;
+  font-family: "Pretendard", "Malgun Gothic", "Noto Sans KR", system-ui, sans-serif;
+  color: #172837;
+  background: #f0f3f5;
+  font-size: 13px;
+  line-height: 1.55;
+}
+* { box-sizing: border-box; }
+body { margin: 0; }
+main {
+  background: #fff; max-width: 1100px; margin: 30px auto;
+  padding: 48px 50px; box-shadow: 0 6px 28px #182a3d10;
+}
+header {
+  padding-bottom: 20px; margin-bottom: 20px; border-bottom: 2px solid #158479;
+}
+.brand { display: flex; align-items: center; gap: 8px; font-weight: 800; font-size: 19px; }
+.brand-mark {
+  display: inline-grid; place-items: center; width: 30px; height: 30px;
+  border-radius: 8px; background: #172837; color: #d7eb61; font-size: 18px; font-weight: 800;
+}
+.eyebrow { color: #147a70; font-size: 11px; font-weight: 700; letter-spacing: .07em; }
+.header-top { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
+.stamp { background: #e9f3f0; color: #17695e; padding: 4px 10px; border-radius: 3px; font-weight: 700; font-size: 11px; }
+h1 { font-size: 27px; line-height: 1.3; margin: 20px 0 10px; letter-spacing: -.05em; }
+.meta { display: flex; flex-wrap: wrap; gap: 9px 20px; font-size: 11.5px; color: #566674; }
+.notice {
+  background: #f0f8f6; border-left: 3px solid #168678; padding: 11px 14px;
+  font-size: 12px; color: #35524c; margin: 22px 0;
+}
+h2 { color: #172837; font-size: 19px; letter-spacing: -.03em; margin: 28px 0 12px; }
+h3 { font-size: 14px; margin: 20px 0 8px; }
+.metrics { display: grid; grid-template-columns: repeat(4, 1fr); gap: 9px; }
+.metric {
+  padding: 12px 13px; border: 1px solid #dbe4e8; border-radius: 4px;
+}
+.metric span { display: block; color: #627181; font-size: 11px; }
+.metric strong { display: block; font-size: 27px; line-height: 1.3; font-variant-numeric: tabular-nums; }
+.metric:last-child strong { color: #ac6819; }
+.work-flow {
+  display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+  gap: 8px; padding: 12px 0 0;
+}
+.legend { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; font-size: 11.5px; }
+.legend span { display: inline-flex; gap: 5px; align-items: center; }
+.dot { width: 7px; height: 7px; border-radius: 50%; display: inline-block; }
+.todo-color { background: #94a3b3; }
+.doing-color { background: #d19a44; }
+.done-color { background: #168678; }
+.meter { width: 100%; height: 8px; background: #edf1f3; display: flex; border-radius: 12px; overflow: hidden; }
+table { border-collapse: collapse; width: 100%; font-size: 11.5px; table-layout: fixed; }
+thead th { background: #eef3f5; color: #364a58; padding: 8px; font-weight: 700; text-align: left; }
+td { border-bottom: 1px solid #e1e7ea; vertical-align: top; padding: 9px 8px; word-break: keep-all; overflow-wrap: anywhere; }
+td strong { font-family: "SFMono-Regular", Consolas, monospace; font-size: 11px; font-weight: 700; }
+.sub { color: #5a6b78; font-size: 10.5px; display: block; }
+.flag { display: inline-block; color: #996019; background: #fff2df; padding: 1px 5px; font-size: 10px; font-weight: 700; border-radius: 3px; white-space: nowrap; }
+.flag-high { color: #a84932; background: #fdf0e9; }
+.stage { font-weight: 700; color: #47596a; }
+.stage-done { color: #11746a; }
+.stage-doing { color: #976119; }
+.evidence-item { margin: 0 0 4px; }
+.evidence-item:last-child { margin: 0; }
+.empty { color: #657585; padding: 12px 0; font-size: 12px; }
+.summary-line { color: #617181; font-size: 11.5px; margin-bottom: 8px; }
+footer { margin-top: 32px; padding-top: 14px; border-top: 1px solid #cdd9dd; color: #677582; font-size: 10.5px; }
+@media(max-width: 700px) {
+  main { margin: 0; padding: 22px 17px; }
+  .metrics { grid-template-columns: repeat(2, 1fr); }
+  .table-scroll { overflow-x: auto; }
+  table { min-width: 660px; }
+}
+@page { size: A4; margin: 12mm 11mm; }
+@media print {
+  :root { font-size: 11px; background: #fff; }
+  body { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+  main { margin: 0; max-width: none; padding: 0; box-shadow: none; }
+  h2, h3, .summary-line, .notice { break-after: avoid; }
+  thead { display: table-header-group; }
+  tr, .metric, .notice { break-inside: avoid; }
+  table { font-size: 9.5px; min-width: 0; }
+  td, th { padding: 5px 6px; }
+  td strong, .sub, .flag { font-size: 9px; }
+  .table-scroll { overflow: visible; }
+  .metric strong { font-size: 22px; }
+  .metric span { font-size: 10px; }
+  h1 { font-size: 25px; }
+}

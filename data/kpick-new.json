@@ -1,0 +1,14 @@
+{
+  "source_id": "KP-SAMPLE",
+  "document_id": "DOC-112",
+  "title": "AI 생성 결과 확인 절차 지침",
+  "organization": "모의 AI정책센터",
+  "source_url": "https://example.invalid/DOC-112",
+  "published_at": "2026-12-26",
+  "collected_at": "2026-12-26T09:30:00+09:00",
+  "document_type": "지침",
+  "version": 1,
+  "content_hash": "50db5978b43f2df7376151aef3c188efea0181ea7c3222a23650e53ab13355ca",
+  "change_type": "created",
+  "content_ref": "sample://DOC-112/1"
+}

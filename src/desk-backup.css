@@ -1,0 +1,45 @@
+.desk-backup {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:16px;
+  padding:18px 21px;
+  margin-top:16px;
+}
+.desk-backup-intro {
+  display:flex;
+  align-items:center;
+  gap:13px;
+  flex:1 1 260px;
+  min-width:0;
+}
+.desk-backup-icon {
+  display:grid;
+  place-items:center;
+  width:42px;
+  height:42px;
+  flex:none;
+  color:var(--blue);
+  background:#eef2ff;
+  border-radius:10px;
+}
+.desk-backup-intro h3 {font-size:15px}
+.desk-backup-intro p {font-size:12px;color:var(--muted);margin-top:4px}
+.desk-backup-intro .desk-backup-point {color:#4b6091;font-weight:560}
+.desk-backup-actions {display:flex;flex-wrap:wrap;min-width:0;gap:8px}
+.desk-backup-status {flex-basis:100%;font-size:13px;color:var(--blue);overflow-wrap:anywhere}
+.desk-backup-status.error {color:#aa353a}
+.desk-backup-summary {width:100%;border-collapse:collapse;text-align:left;font-size:14px}
+.desk-backup-summary :is(th,td) {border-bottom:1px solid var(--line);padding:12px 8px}
+.desk-backup-summary th {font-weight:560}
+.desk-backup-summary :is(th,td):not(:first-child) {text-align:right;white-space:nowrap}
+.desk-backup-summary td {color:#64728b}
+.desk-backup-summary b {color:var(--ink)}
+@media (max-width:480px) {
+  .desk-backup {padding:14px;gap:13px}
+  .desk-backup-actions {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));width:100%}
+  .desk-backup-actions .btn {min-width:0;padding-inline:6px;gap:5px;font-size:12px}
+  .desk-backup-actions .btn:first-child {grid-column:1/-1}
+  .desk-backup-actions .btn svg {width:14px;height:14px}
+  .desk-backup-summary :is(th,td) {padding:10px 5px;font-size:13px}
+}

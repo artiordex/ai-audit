@@ -1,0 +1,210 @@
+.catalog {
+  display: grid;
+  gap: var(--gap);
+}
+.catalog-summary {
+  display: grid;
+  grid-template-columns: repeat(3,minmax(0,1fr));
+  gap: var(--gap);
+}
+.catalog-summary-item {
+  position: relative;
+  min-width: 0;
+  display: grid;
+  gap: 7px;
+  padding: 18px 21px;
+  text-align: left;
+  background: white;
+  color: inherit;
+}
+button.catalog-summary-item:hover {
+  border-color: #c5cff9;
+  box-shadow: 0 4px 12px #17285109;
+}
+.catalog-summary-title {
+  font-size: 14px;
+  color: #52617a;
+  font-weight: 600;
+  padding-right: 43px;
+}
+.catalog-summary-value {
+  color: var(--ink);
+  font-size: 31px;
+  font-weight: 730;
+  letter-spacing: -.045em;
+  font-variant-numeric: tabular-nums;
+}
+.catalog-summary-value small {
+  color: #65728a;
+  font-size: 14px;
+  font-weight: 550;
+  margin-left: 5px;
+}
+.catalog-summary-icon {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  background: #edf1ff;
+  color: var(--blue);
+}
+.catalog-summary-icon.green {background:#e2f8f1;color:#0ca886}
+.catalog-summary-icon.orange {background:#fff2df;color:#e78625}
+.catalog-records-head {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 22px 0;
+}
+.catalog-title {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+.catalog-title>svg {color: var(--blue);flex-shrink: 0}
+.catalog-title h2 {margin: 0 0 3px}
+.catalog-title p {font-size: 13px;line-height: 1.4}
+.catalog-record-count {
+  background: #f3f5f9;
+  color: #62718a;
+  padding: 5px 10px;
+  border-radius: 15px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+.catalog-table .catalog-law-cell {
+  min-width: 245px;
+  max-width: 460px;
+  white-space: normal;
+}
+.catalog-table .catalog-law-cell .item-title {min-width:0}
+.catalog-table .catalog-date-cell {white-space:nowrap;font-variant-numeric:tabular-nums}
+.catalog-origin,.catalog-status {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  font-size: 12px;
+  font-weight: 580;
+  padding: 5px 8px;
+  border-radius: 6px;
+  line-height: 1.15;
+  white-space: nowrap;
+  background: #f1f4f8;
+  color: #5b6a80;
+}
+.catalog-origin.reference {background: #edf2ff;color: #435bc7}
+.catalog-status i {width:6px;height:6px;flex:none;border-radius:50%;background:currentColor}
+.catalog-status.pending,.catalog-status.incomplete {background:#fff4e3;color:#9f640f}
+.catalog-status.ready {background:#edf2ff;color:#435bc7}
+.catalog-status.active {background:#e3f8f1;color:#087b67}
+.catalog-metadata {
+  border: 1px solid #e3e8f1;
+  border-radius: 10px;
+  background: white;
+  overflow: hidden;
+}
+.catalog-metadata-dates {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #f7f9fc;
+  border-bottom: 1px solid #e3e8f1;
+}
+.catalog-metadata-dates>div {
+  display: grid;
+  grid-template-columns: max-content 1fr;
+  gap: 5px 8px;
+  align-items: center;
+  padding: 13px 16px;
+  color: #61728a;
+  font-size: 12px;
+}
+.catalog-metadata-dates>div+div {border-left: 1px solid #e3e8f1}
+.catalog-metadata-dates b {grid-column: 1/-1;font-size: 17px;color: var(--ink);font-variant-numeric: tabular-nums}
+.catalog-metadata dl {display:grid;grid-template-columns:auto minmax(0,1fr);gap:9px 15px;font-size:13px;padding:14px 16px;margin:0}
+.catalog-metadata dt {color:var(--muted)}
+.catalog-metadata dd {color:var(--ink);margin:0}
+.catalog-source-link {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+  font-weight: 600;
+  background: #f8faff;
+  color: var(--blue);
+  border-top: 1px solid #e3e8f1;
+  padding: 12px 16px;
+  font-size: 13px;
+  text-decoration: none;
+}
+.catalog-source-link:hover {background: #edf2ff;text-decoration: underline}
+.catalog-criteria {display: grid;gap:8px}
+.catalog-criteria .criterion {margin-bottom:0}
+.catalog-criteria>.panel-head {margin-bottom:0 !important}
+.catalog-criteria>p {margin:0 0 4px}
+.catalog-impact {display:grid;gap:10px}
+.catalog-impact-metrics {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(105px,1fr));
+  gap: 8px;
+}
+.catalog-impact-metrics>div {
+  display:grid;
+  gap:5px;
+  background: #f7f9fc;
+  border:1px solid #e3e8f1;
+  border-radius:8px;
+  padding:12px;
+}
+.catalog-impact-metrics small {font-size:12px;font-weight:500;color:var(--muted)}
+.catalog-impact-metrics b {font-size:23px;line-height:1.2;font-weight:700;color:var(--ink)}
+.catalog-impact-metrics b small {margin-left:3px}
+.catalog-impact-list {list-style:none;margin:0;padding:0;border:1px solid #e7ebf3;border-radius:8px}
+.catalog-impact-list>li {display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 12px;font-size:13px}
+.catalog-impact-list>li+li {border-top:1px solid #edf0f5}
+.catalog-editor-criterion {display:grid;gap:12px}
+.catalog-add {justify-content:center}
+.catalog-consent {
+  display:flex;
+  align-items:flex-start;
+  gap:9px;
+  font-size:13.5px;
+  color:#526078;
+  line-height:1.5;
+}
+.catalog-consent input {flex:none;width:17px;min-height:17px;height:17px;margin-top:2px;accent-color:var(--blue)}
+@media(max-width:1000px) {
+  .catalog-summary-item {padding:15px}
+  .catalog-summary-icon {width:33px;height:33px;top:15px;right:15px}
+  .catalog-summary-icon svg {width:17px;height:17px}
+  .catalog-summary-title {font-size:13px;padding-right:35px}
+}
+@media(max-width:760px) {
+  .catalog-summary {gap:8px}
+  .catalog-summary-item {padding:13px 10px}
+  .catalog-summary-item .muted {font-size:11px;line-height:1.3}
+  .catalog-summary-title {padding-right:0;line-height:1.35}
+  .catalog-summary-icon {display:none}
+  .catalog-summary-value {font-size:25px}
+  .catalog-records-head {padding:16px 14px 0}
+  .catalog-title {align-items:flex-start;gap:8px}
+  .catalog-title>svg {width:17px;height:17px;margin-top:2px}
+  .catalog-title p {font-size:12px}
+  .catalog-record-count {font-size:11px}
+  .catalog-table .catalog-law-cell {flex-basis:100%;min-width:0;max-width:none}
+  .catalog-table .catalog-date-cell {flex-basis:100%;display:flex;align-items:center;gap:10px}
+  .catalog-table .catalog-date-cell:before {content:'시행'}
+  .catalog-table .catalog-date-cell small {margin:0}
+  .catalog-table .catalog-count-cell:before {content:'기준 '}
+}
+@media(max-width:400px) {
+  .catalog-summary-item .muted {display:none}
+  .catalog-record-count {display:none}
+  .catalog-impact-metrics {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+.catalog-status.future {background:#fff4e3;color:#9f640f}
+.catalog-status.conflict {background:#fff4e3;color:#9f640f}

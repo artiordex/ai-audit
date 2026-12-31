@@ -1,0 +1,14 @@
+{
+  "source_id": "KP-SAMPLE",
+  "document_id": "DOC-101",
+  "title": "AI 투명성 고지 가이드라인",
+  "organization": "모의 AI정책센터",
+  "source_url": "https://example.invalid/DOC-101",
+  "published_at": "2026-12-26",
+  "collected_at": "2026-12-26T09:30:00+09:00",
+  "document_type": "가이드라인",
+  "version": 3,
+  "content_hash": "1c595792a94ca02dcc0c8c2690389c422edc9032b10304624c87f946cc1f2c9d",
+  "change_type": "updated",
+  "content_ref": "sample://DOC-101/3"
+}

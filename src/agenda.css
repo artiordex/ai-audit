@@ -1,0 +1,127 @@
+.saved-agenda {
+  margin-top:20px;
+  padding:20px 24px;
+  border-color:#dce5f0;
+}
+.agenda-header,.agenda-heading,.agenda-controls,.agenda-summary,.agenda-summary>button,.agenda-date,.agenda-link {
+  display:flex;
+  align-items:center;
+}
+.agenda-header,.agenda-controls {
+  justify-content:space-between;
+  flex-wrap:wrap;
+  gap:14px;
+}
+.agenda-heading {gap:12px;min-width:0}
+.agenda-icon {
+  background:#edf2ff;
+  color:#4560e0;
+  width:42px;
+  height:42px;
+  border-radius:12px;
+  display:grid;
+  place-items:center;
+  flex:none;
+}
+.agenda-heading h2 {font-size:18px;line-height:1.4}
+.agenda-heading p {
+  margin-top:3px;
+  color:#64728b;
+  font-size:13px;
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+}
+.agenda-controls {
+  margin-top:18px;
+  padding:12px 0;
+  border-top:1px solid #ecf0f6;
+}
+.agenda-summary {gap:7px;flex-wrap:wrap}
+.agenda-summary>button {
+  gap:7px;
+  min-height:36px;
+  padding:5px 10px;
+  border:1px solid #e5eaf1;
+  border-radius:8px;
+  font-size:13px;
+  color:#5d6c85;
+}
+.agenda-summary>button:hover {background:#f5f7fc}
+.agenda-summary>button[aria-pressed=true] {background:#edf2ff;border-color:#b8c6f7;color:#304dbb}
+.agenda-summary strong {font-size:16px;font-weight:730;font-variant-numeric:tabular-nums}
+.agenda-summary .agenda-overdue,.agenda-status.agenda-overdue {color:#a04c44}
+.agenda-summary .agenda-today,.agenda-status.agenda-today {color:#a15d22}
+.agenda-summary .agenda-soon,.agenda-status.agenda-soon {color:#3454c5}
+.agenda-list {
+  margin:0;
+  padding:0;
+  list-style:none;
+  max-height:356px;
+  overflow:auto;
+  scrollbar-width:thin;
+  border-top:1px solid #ecf0f6;
+}
+.agenda-row {
+  display:grid;
+  grid-template-columns:minmax(185px,1fr) minmax(0,3fr);
+  align-items:center;
+  gap:18px;
+  padding:12px 2px;
+  border-bottom:1px solid #ecf0f6;
+}
+.agenda-date {gap:8px;justify-content:space-between}
+.agenda-date time {font-size:14px;font-weight:650;color:#253650;white-space:nowrap;font-variant-numeric:tabular-nums}
+.agenda-status {
+  font-size:12px;
+  padding:4px 7px;
+  border-radius:7px;
+  color:#58667c;
+  background:#f0f3f7;
+  font-weight:650;
+  white-space:nowrap;
+}
+.agenda-status.agenda-overdue {background:#fceeed}
+.agenda-status.agenda-today {background:#fff2df}
+.agenda-status.agenda-soon {background:#edf2ff}
+.agenda-record {min-width:0}
+.agenda-task {display:block;margin-top:3px;line-height:1.5;font-size:12px;color:#52637d;overflow-wrap:anywhere}
+.agenda-record>span {display:block;font-size:12px;color:#67768d;margin-bottom:3px}
+.agenda-link {
+  text-decoration:none;
+  color:#263956;
+  font-size:14px;
+  line-height:1.5;
+  font-weight:650;
+  gap:5px;
+  justify-content:space-between;
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+}
+.agenda-link:hover {color:#3454c5}
+.agenda-link svg {color:#6b80ad}
+.agenda-caption,.agenda-empty {color:#64728b;font-size:12px;margin-top:12px;word-break:keep-all;overflow-wrap:anywhere}
+.agenda-empty {padding:14px 0}
+.agenda-month {max-width:550px;margin:4px auto 20px}
+.agenda-month-heading {display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.agenda-month-heading .select {min-width:0}
+.agenda-days {display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:3px;text-align:center;color:#77849b}
+.agenda-days b {padding:4px 0;font-size:13px}
+.agenda-days button,.agenda-days span {line-height:40px;font-variant-numeric:tabular-nums;font-size:14px}
+.agenda-days button {background:#ebf1ff;color:#324ec0;font-weight:700;position:relative;border-radius:9px}
+.agenda-days button small {font-size:10px;line-height:12px;position:absolute;right:3px;top:2px}
+.agenda-days button:hover,.agenda-days button[aria-pressed=true] {background:#3c59d9;color:white}
+@media(max-width:650px) {
+  .saved-agenda {margin-top:14px;padding:16px}
+  .agenda-heading h2 {font-size:16px}
+  .agenda-heading p {font-size:12px}
+  .agenda-icon {width:36px;height:36px;border-radius:10px}
+  .agenda-header>.btn {margin-left:auto}
+  .agenda-controls {gap:12px;margin-top:12px}
+  .agenda-controls .select {max-width:100%}
+  .agenda-summary {gap:6px}
+  .agenda-summary>button {font-size:12px;gap:5px;padding:5px 8px}
+  .agenda-summary strong {font-size:15px}
+  .agenda-row {display:block;padding:10px 3px}
+  .agenda-date {justify-content:flex-start;margin-bottom:6px}
+  .agenda-date time,.agenda-link {font-size:13px}
+}

@@ -5,7 +5,7 @@
 목적: Kguard의 허가 범위와 증거 처리 원칙을 정의함
 작성자: AI전략팀
 작성일: 2026-12-20
-수정일: 2026-12-20
+수정일: 2026-12-25
 =============================================================================
 -->
 
@@ -21,3 +21,6 @@
 - Handoff = Kdoc 공개 계약으로 마스킹한 증적과 검토 결과만 전달함 앱 간 직접 import 금지
 - Boundary = Kspec은 웹 화면 감수 · Model Forge는 오프라인 모델 평가 · Kguard는 시스템 감사 보조
 - MCP = 기본 sample · 선택 reuse · knowledge 금지
+- OpenAI = 신규 구현의 독자 호출 금지 · Python은 `toolkit.llm.providers.complete_openai_responses` + `toolkit.text.compile_domain_pack` + `toolkit.llm.preflight`, TS/Node는 `@artiordex/toolkit-node` `openai-responses.ts` 경유
+- Route = `~/projects/cast/scripts/project_route.py`의 `recommended_effort`를 따름 · L3 `local` 권고보다 Kguard 차단 우선 · 승인 전 로컬 연결 금지
+- Effort = 기본 `xhigh` · 결정론 검증은 1회 재시도 · L3 차단과 기존 증적 규칙 우선

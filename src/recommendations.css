@@ -1,0 +1,85 @@
+.recommendations {
+  margin:34px 0;
+  min-width:0;
+  word-break:keep-all;
+  overflow-wrap:anywhere;
+}
+.rec-heading {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+.rec-heading h2 {
+  font-size:26px;
+  font-weight:760;
+  letter-spacing:-.04em;
+}
+.rec-heading h2 span {
+  font-size:.65em;
+  font-weight:680;
+  color:#425cda;
+  white-space:nowrap;
+}
+.rec-heading button {
+  display:flex;
+  align-items:center;
+  gap:6px;
+  color:#485c92;
+  padding:8px 12px;
+  border:1px solid #dbe3f2;
+  border-radius:8px;
+  font-size:14px;
+  font-weight:650;
+  flex:none;
+}
+.rec-heading button:hover {background:#f0f4ff;color:var(--blue)}
+.rec-summary {font-size:14px;color:#617087;line-height:1.55;margin:6px 0 16px}
+.rec-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.rec-card {
+  display:flex;
+  flex-direction:column;
+  min-width:0;
+  border:1px solid #dfe5ee;
+  border-radius:16px;
+  padding:18px;
+  background:#fff;
+  --rec-fg:#365bc8;
+  --rec-bg:#ebf1ff;
+}
+.rec-card[data-kind=benefit] {--rec-fg:#855a0a;--rec-bg:#fff4d7}
+.rec-meta {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;font-size:12px;color:#617087}
+.rec-meta span:first-child {background:var(--rec-bg);color:var(--rec-fg);border-radius:6px;font-weight:650;padding:5px 8px}
+.rec-card h3 {font-size:17px;line-height:1.45;letter-spacing:-.03em;margin:11px 0 4px}
+.rec-card h3 a,.rec-foot a {color:inherit;text-decoration:none}
+.rec-card h3 a:hover,.rec-foot a:hover {color:var(--blue);text-decoration:underline}
+.rec-agency {font-size:13px;color:#627089;margin-bottom:6px}
+.rec-target {font-size:13px;line-height:1.5;color:#526681;margin:0 0 12px}
+.rec-evidence {padding:12px;border-radius:10px;background:#f5f7fb;color:#596980;line-height:1.6;font-size:13px}
+.rec-evidence .rec-basis {color:#344d90;font-weight:650}
+.rec-evidence .rec-target-warning{color:#805922;font-weight:650}
+.rec-grid[tabindex]{scroll-margin-top:14px}
+.rec-evidence .rec-match-count {color:#53647d;font-size:12px;margin-bottom:6px}
+.rec-profile {color:#536783}
+.rec-evidence h4 {margin:0 0 5px;font-size:13px;color:#3659b8}
+.rec-evidence h4.rec-verify {margin:12px 0 5px;color:#785c22}
+.rec-evidence p {margin:3px 0;line-height:1.55}
+.rec-evidence ul {margin:0;padding-left:1.1em}
+.rec-evidence li+li {margin-top:3px}
+.rec-more {font-size:12px;color:#616f87}
+.rec-foot {display:flex;align-items:center;flex-wrap:wrap;gap:6px 10px;margin-top:auto;padding-top:14px;font-size:12px;color:#65748a}
+.rec-foot a {display:inline-flex;align-items:center;gap:4px;margin-left:auto;color:#3659b8;font-weight:650;white-space:nowrap}
+.rec-caption {color:#65748a;font-size:13px;line-height:1.5;margin:9px 0 0}
+.rec-empty {padding:25px 20px;background:#f7f9fd;border:1px solid #e5eaf4;border-radius:14px}
+.rec-empty strong {color:#394b69;font-size:15px}
+.rec-empty p {margin:8px 0 0;color:#617087;font-size:13px;line-height:1.55}
+@media(max-width:900px) {
+  .rec-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .recommendations {margin:27px 0}
+}
+@media(max-width:620px) {
+  .rec-grid {grid-template-columns:1fr}
+  .rec-heading h2 {font-size:21px}
+  .rec-heading button {font-size:13px;padding:7px 9px}
+  .rec-card {padding:15px}
+}

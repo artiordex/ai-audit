@@ -1,0 +1,155 @@
+.company-impact {
+  margin-top:24px;
+  padding:22px;
+  border:1px solid #dee5f0;
+  border-radius:16px;
+  background:white;
+}
+.company-impact-heading,.company-impact-heading h2,.company-impact-heading>a {
+  display:flex;
+  align-items:center;
+  gap:8px;
+}
+.company-impact-heading {justify-content:space-between;flex-wrap:wrap;margin-bottom:14px}
+.company-impact-heading h2 {font-size:19px}
+.company-impact-heading h2 svg,.company-impact-groups h3 svg {color:#425eea}
+.company-impact-heading p {margin-top:4px;color:#657286;font-size:13px}
+.company-impact-heading>a {font-size:13px;padding-block:7px;flex:none}
+.company-impact-heading-actions {display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+.company-impact-heading-actions>a {display:inline-flex;align-items:center;gap:4px;font-size:13px;padding-block:5px}
+.company-impact-notice {
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  border-radius:10px;
+  padding:11px 13px;
+  background:#fff7e7;
+}
+.company-impact-notice>span {
+  flex:none;
+  margin-top:1px;
+  padding:3px 6px;
+  border-radius:5px;
+  font-size:12px;
+  font-weight:700;
+  color:#784e14;
+  background:#ffe9b9;
+}
+.company-impact-notice p {font-size:12.5px;line-height:1.6;color:#755624;margin:0}
+.company-impact-groups {
+  display:grid;
+  grid-template-columns:repeat(2,minmax(0,1fr));
+  gap:20px;
+  align-items:start;
+  margin-top:20px;
+}
+.company-impact-groups>section {min-width:0;display:grid;gap:10px}
+.company-impact-groups h3 {
+  display:flex;
+  align-items:center;
+  gap:7px;
+  font-size:16px;
+  font-weight:700;
+  margin:0 0 3px;
+}
+.company-impact-groups h3 span {margin-left:auto;color:#526bbd;font-size:13px}
+.company-impact-law,.company-impact-policy {
+  border:1px solid #e4e9f1;
+  padding:14px;
+  border-radius:12px;
+  min-width:0;
+}
+.company-impact-badges {display:flex;gap:5px;flex-wrap:wrap;margin-bottom:8px}
+.company-impact-badges span {
+  display:inline-block;
+  padding:3px 6px;
+  border-radius:5px;
+  background:#edf2fb;
+  color:#526796;
+  font-size:11.5px;
+  font-weight:650;
+}
+.company-impact-badges .impact-warning {color:#9f4238;background:#fff0ed}
+.company-impact h4 {font-size:15px;font-weight:730;line-height:1.55;margin:0}
+.company-impact h4>a {color:#263a65;font-weight:730}
+.company-impact-facts {
+  margin:9px 0 0;
+  display:flex;
+  align-items:flex-start;
+  gap:6px 14px;
+  flex-wrap:wrap;
+}
+.company-impact-facts>div {display:flex;min-width:0;gap:5px;align-items:baseline}
+.company-impact-facts dt {font-size:11.5px;color:#69778b;flex:none}
+.company-impact-facts dd {font-size:12.5px;color:#43536b;margin:0}
+.company-impact-basis,.company-impact-next {margin:8px 0 0;font-size:12.5px;line-height:1.65;color:#52617a}
+.company-impact-basis strong,.company-impact-next strong {font-weight:680;color:#435785}
+.company-impact-next {background:#f5f7fb;padding:8px;border-radius:7px}
+.company-impact-evidence {margin-top:9px}
+.company-impact-evidence>summary {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:9px;
+  min-height:34px;
+  padding-block:6px;
+  color:#415a9b;
+  font-size:12.5px;
+  font-weight:650;
+  cursor:pointer;
+  list-style:none;
+}
+.company-impact-evidence>summary::-webkit-details-marker {display:none}
+.company-impact-evidence[open]>summary svg {transform:rotate(180deg)}
+.company-impact-evidence:focus-visible,.company-impact-evidence>summary:focus-visible {outline-offset:3px}
+.company-impact-criteria,.company-impact-changes,.company-impact-checklist {
+  list-style:none;
+  margin:8px 0 0;
+  padding:0;
+  display:grid;
+  gap:8px;
+}
+.company-impact-criteria>li,.company-impact-changes>li {
+  display:grid;
+  gap:4px;
+  padding:8px 9px;
+  background:#f7f9fc;
+  border-radius:7px;
+  font-size:12px;
+  color:#52617a;
+}
+.company-impact-criteria :is(strong,small) {color:#40547c;font-size:12px}
+.company-impact-criteria .impact-warning {color:#9f4238}
+.company-impact-criteria p {font-size:12px;margin:0;line-height:1.6}
+.company-impact-changes svg {vertical-align:middle;color:#6b7da5}
+.company-impact-changes>li :is(strong,span) {min-width:0;overflow-wrap:anywhere;white-space:pre-line}
+.company-impact-version {border-top:1px solid #e9edf3;padding-top:10px;margin-top:12px;font-size:12.5px}
+.company-impact-checklist {list-style:disc;padding-left:17px;gap:4px;color:#52617a;font-size:12px}
+.company-impact .impact-subnote {font-size:12px;margin:7px 0;color:#637087;line-height:1.6}
+.company-impact-links {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  border-top:1px solid #edf0f5;
+  padding-top:9px;
+  margin-top:5px;
+}
+.company-impact-links>a,.company-impact-empty>a {display:inline-flex;align-items:center;gap:4px;font-size:12.5px}
+.company-impact-empty {background:#f5f7fb;border-radius:10px;padding:13px}
+.company-impact-empty p {font-size:13px;margin:0 0 10px;color:#5d6b84}
+@media(max-width:800px) {
+  .company-impact-groups {grid-template-columns:minmax(0,1fr);gap:18px}
+}
+@media(max-width:550px) {
+  .company-impact {margin-top:16px;padding:14px}
+  .company-impact-heading {gap:3px 8px}
+  .company-impact-heading h2 {font-size:17px}
+  .company-impact-heading p {font-size:12px}
+  .company-impact-notice {padding:9px;gap:7px}
+  .company-impact-notice>span {font-size:11px;padding:3px 5px}
+  .company-impact-notice p {font-size:12px}
+  .company-impact-law,.company-impact-policy {padding:11px}
+  .company-impact-facts {gap:5px 10px}
+}

@@ -1,0 +1,18 @@
+.my-account-actions, .session-buttons { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.session-buttons { justify-content: flex-end; }
+.my-sessions { display: grid; gap: 18px; line-height: 1.6; }
+.my-sessions dl { margin: 0; }
+.my-sessions dl > div { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 18px; padding: 12px 0; border-bottom: 1px solid #e1e6ef; }
+.my-sessions dd { margin: 0; font-weight: 650; }
+.my-sessions p { margin: 0; color: #475569; }
+.my-sessions .session-question { padding: 14px; color: #6b3d09; background: #fff6e5; border-radius: 12px; }
+.session-password-form { gap: 15px; }
+.session-password-form fieldset { border: 0; display: grid; gap: 12px; min-width: 0; padding: 0; margin: 0; }
+.session-password-form .field { gap: 5px; }
+.session-password-form small { color: #64748b; font-size: 12px; }
+.session-password-form .error { color: #a2383d; }
+@media (max-width: 480px) {
+  .my-account-actions .btn, .session-buttons .btn { font-size: 13px; min-height: 40px; }
+  .my-sessions { font-size: 14px; gap: 12px; }
+  .session-password-form .session-buttons .btn { width: 100%; justify-content: center; }
+}

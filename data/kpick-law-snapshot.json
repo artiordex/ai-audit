@@ -1,0 +1,35 @@
+{
+  "records": [
+    {
+      "kind": "law",
+      "source": "국가법령정보센터",
+      "title": "인공지능 발전과 신뢰 기반 조성 등에 관한 기본법",
+      "agency": "과학기술정보통신부",
+      "notice_type": "법령",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=291229",
+      "notice_id": "291229",
+      "revision_number": "",
+      "published_date": "2026-10-20",
+      "effective_date": "2027-04-21",
+      "promulgation_number": "제22076호",
+      "revision_type": "일부개정",
+      "checked_at": "2026-12-26T16:02:34+09:00"
+    },
+    {
+      "kind": "law",
+      "source": "국가법령정보센터",
+      "title": "인공지능 발전과 신뢰 기반 조성 등에 관한 기본법 시행령",
+      "agency": "과학기술정보통신부",
+      "notice_type": "법령",
+      "url": "https://www.law.go.kr/LSW/lsInfoP.do?lsiSeq=288145",
+      "notice_id": "288145",
+      "revision_number": "",
+      "published_date": "2026-07-20",
+      "effective_date": "2026-07-21",
+      "promulgation_number": "제36506호",
+      "revision_type": "일부개정",
+      "checked_at": "2026-12-26T16:02:34+09:00"
+    }
+  ],
+  "warnings": []
+}

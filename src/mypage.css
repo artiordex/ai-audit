@@ -1,0 +1,93 @@
+.preferences,.my-page,.personal-invite {word-break:keep-all;overflow-wrap:anywhere}
+.preferences .pref-step {display:block;color:#3d57c7;font-size:13px;font-weight:720;margin-bottom:6px}
+.preferences h3 {font-size:21px;outline:none;line-height:1.36}
+.preferences h4 {font-size:15px;margin:22px 0 0}
+.preferences p {font-size:13px;margin-top:7px}
+.preferences :is(.form-grid,.audience-grid,.interest-chips) {margin-top:17px}
+.preferences .form-grid {gap:11px}
+.preferences .actions {margin-top:22px}
+.preferences .actions button {min-height:42px}
+.preferences input[type=date] {min-width:0;width:100%}
+.audience-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.audience-grid label,.interest-chips button {
+  display:flex;align-items:center;justify-content:center;gap:6px;
+  border:1px solid #dbe2ed;color:#40516b;font-size:14px;cursor:pointer;
+  background:white;font-weight:620
+}
+.audience-grid label {flex-direction:column;min-height:82px;border-radius:12px;position:relative}
+.audience-grid input {position:absolute;opacity:0;width:1px;height:1px}
+.audience-grid label:has(:focus-visible) {outline:3px solid #83a2fb;outline-offset:2px}
+.audience-grid label.chosen,.interest-chips [aria-pressed=true] {background:#eef2ff;color:#324fc9;border-color:#5370ed}
+.audience-grid label:hover,.interest-chips button:hover {border-color:var(--blue)}
+.interest-chips {display:flex;flex-wrap:wrap;gap:7px}
+.interest-chips button {border-radius:20px;min-height:38px;padding:0 14px}
+.copy-option {margin-top:16px;border-radius:12px;background:#f5f7fb;padding:15px}
+.copy-option label {display:flex;align-items:center;gap:7px;font-weight:650;cursor:pointer}
+.personal-invite {margin-top:24px;display:flex;align-items:center;gap:16px;border-radius:17px;background:#f0f4ff;padding:24px}
+.personal-invite>svg {color:var(--blue)}
+.personal-invite h2,.my-activity h2,.my-updates h2 {font-size:18px}
+.personal-invite p {font-size:14px;margin-top:4px}
+.personal-invite button {flex:none;margin-left:auto;min-height:40px}
+.my-heading,.my-summary,.my-row,.my-activity h2,.my-summary a {display:flex;align-items:center;gap:9px}
+.my-heading {justify-content:space-between;flex-wrap:wrap;margin:18px 0 20px}
+.my-heading h1 {font-size:32px}
+.my-heading p {margin-top:6px}
+.my-summary {padding:26px;border-radius:19px;background:#eef3ff;gap:20px}
+.my-summary>div {flex:1;min-width:0}
+.my-summary>div+div {border-left:1px solid #d2dbf2;padding-left:5%}
+.my-summary span {color:#475779;font-weight:610}
+.my-summary strong {display:block;font-size:25px;margin-top:6px;color:#2e48bb}
+.my-page a,.rec-caption a {color:#3551c4;font-weight:640;text-decoration:none}
+.my-page a:hover,.rec-caption a:hover {text-decoration:underline}
+.my-activity {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:24px}
+.my-activity section,.my-updates {padding:22px;border:1px solid #dee5f0;border-radius:16px}
+.my-updates {margin-top:20px}
+.my-activity svg {color:#425eea}
+.my-activity p {font-size:14px;margin-top:14px}
+.my-activity p a {display:block;margin-top:6px}
+.my-row {padding:14px 0 0;margin-top:14px;border-top:1px solid var(--line)}
+.my-row b {font-size:13px;font-weight:640;flex:none}
+.my-row>span {color:#34435b;flex:1;line-height:1.5}
+.my-page .member-panel {border-radius:16px}
+@media(max-width:800px) {
+  .my-activity {grid-template-columns:minmax(0,1fr)}
+  .my-summary>div+div {padding-left:3%}
+  .my-summary {gap:12px}
+  .personal-invite {align-items:start;flex-wrap:wrap;padding:19px;gap:12px}
+  .personal-invite>div {flex:1 1 calc(100% - 40px)}
+  .personal-invite button {margin-left:36px}
+}
+@media(max-width:550px) {
+  .my-heading {margin:12px 0}
+  .my-heading h1 {font-size:25px}
+  .my-heading p,.personal-invite p {font-size:13px}
+  .my-summary {flex-wrap:wrap;padding:17px;gap:9px}
+  .my-summary a {flex-basis:100%;justify-content:flex-end;padding-top:10px;border-top:1px solid #d2dbf2}
+  .my-summary span,.my-row b {font-size:12px}
+  .my-summary strong {font-size:21px}
+  .my-activity {gap:12px;margin-top:16px}
+  .my-activity section,.my-updates {padding:16px}
+  .my-row {display:grid;grid-template-columns:minmax(0,1fr) 16px;gap:5px}
+  .my-row b {grid-column:span 2}
+  .personal-invite h2,.my-activity h2 {font-size:16px}
+  .preferences h3 {font-size:18px}
+  .audience-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+  .audience-grid label {min-height:70px;font-size:13px}
+  .interest-chips button {font-size:13px;padding:0 10px}
+  .preferences .actions {flex-wrap:wrap}
+  .preferences .actions button {font-size:13px;padding-inline:12px}
+}
+@media(max-width:550px), (max-height:700px) {
+  .preferences .actions {position:sticky;bottom:-17px;background:white;padding-block:12px 8px}
+  .preferences :is(button,input,select) {scroll-margin-block:8px 74px}
+}
+.my-summary>.my-links {display:flex;align-items:center;justify-content:flex-end;gap:14px;flex-wrap:wrap;flex:0 0 auto}
+.my-summary>.my-links a {gap:4px;min-height:32px}
+@media(max-width:850px) {
+  .my-summary {flex-wrap:wrap}
+  .my-summary>.my-links {border-left:0;border-top:1px solid #d2dbf2;padding:8px 0 0;flex-basis:100%;justify-content:space-between;gap:5px}
+  .my-summary>.my-links a {flex-basis:auto;border:0;padding:0;font-size:13px}
+}
+@media(max-width:365px) {
+  .my-links svg {display:none}
+}

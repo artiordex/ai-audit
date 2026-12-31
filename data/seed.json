@@ -1,0 +1,1972 @@
+{
+  "revision": 1,
+  "services": [
+    {
+      "id": "SVC-001",
+      "name": "AI 고객상담 챗봇",
+      "team": "product",
+      "tags": [
+        "generative",
+        "personal",
+        "cloud"
+      ]
+    },
+    {
+      "id": "SVC-002",
+      "name": "채용 추천 시스템",
+      "team": "legal",
+      "tags": [
+        "decision",
+        "personal"
+      ]
+    },
+    {
+      "id": "SVC-003",
+      "name": "사내 문서 검색",
+      "team": "engineering",
+      "tags": [
+        "generative",
+        "cloud"
+      ]
+    },
+    {
+      "id": "SVC-004",
+      "name": "공공 민원 도우미",
+      "team": "operations",
+      "tags": [
+        "generative",
+        "decision",
+        "personal",
+        "cloud",
+        "public"
+      ]
+    },
+    {
+      "id": "SVC-005",
+      "name": "계약서 요약 서비스",
+      "team": "product",
+      "tags": [
+        "generative",
+        "personal"
+      ]
+    }
+  ],
+  "policies": [
+    {
+      "event": {
+        "source_id": "KP-SAMPLE",
+        "document_id": "DOC-101",
+        "title": "AI 투명성 고지 가이드라인",
+        "organization": "모의 AI정책센터",
+        "source_url": "https://example.invalid/DOC-101",
+        "published_at": "2026-12-24",
+        "collected_at": "2026-12-24T09:30:00+09:00",
+        "document_type": "가이드라인",
+        "version": 2,
+        "content_hash": "faa4c065bd71bfd4ed8b622190b79ca5f012d1760648e2ad046599a6298b1ec5",
+        "change_type": "updated",
+        "content_ref": "sample://DOC-101/2"
+      },
+      "topic": "ai",
+      "effective": "2027-01-02",
+      "summary": "AI 서비스 사용 사실과 자동화된 추천에 대한 이용자 안내를 점검하는 모의 기준입니다. 이번 판본에서는 안내 위치와 설명 절차를 구체화했습니다.",
+      "criteria": [
+        {
+          "id": "AIT-01",
+          "article": "제1항",
+          "tag": "generative",
+          "question": "AI 생성 응답에 대한 안내가 이용자가 쉽게 확인할 수 있는 위치에 있는가?",
+          "action": "응답 화면의 AI 이용 안내를 검토하고 표준 안내 문구와 확인 이력을 등록합니다.",
+          "priority": "high"
+        },
+        {
+          "id": "AIT-02",
+          "article": "제2항",
+          "tag": "decision",
+          "question": "자동화된 추천 결과에 관해 이용자가 설명을 요청할 수 있는가?",
+          "action": "설명 요청 경로와 담당 부서의 처리 절차를 문서화합니다.",
+          "priority": "high"
+        }
+      ],
+      "previous": [
+        {
+          "source_id": "KP-SAMPLE",
+          "document_id": "DOC-101",
+          "title": "AI 투명성 고지 가이드라인",
+          "organization": "모의 AI정책센터",
+          "source_url": "https://example.invalid/DOC-101",
+          "published_at": "2026-10-05",
+          "collected_at": "2026-10-05T09:30:00+09:00",
+          "document_type": "가이드라인",
+          "version": 1,
+          "content_hash": "7092f21cbde130a539d6a7cba1cf23a971e68d4921068761673aa2088aad6814",
+          "change_type": "created",
+          "content_ref": "sample://DOC-101/1"
+        }
+      ],
+      "history": [
+        {
+          "version": 1,
+          "summary": "AI 생성 응답 안내의 준비 여부를 확인하는 모의 기준입니다.",
+          "effective": "2026-11-02",
+          "criteria": [
+            {
+              "id": "AIT-01",
+              "article": "제1항",
+              "tag": "generative",
+              "question": "AI 생성 응답에 대한 이용자 안내가 마련되어 있는가?",
+              "action": "서비스 이용 안내 문구의 준비 여부를 확인합니다.",
+              "priority": "medium"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": {
+        "source_id": "KP-SAMPLE",
+        "document_id": "DOC-102",
+        "title": "개인정보 처리방침 작성 지침",
+        "organization": "모의 개인정보정책센터",
+        "source_url": "https://example.invalid/DOC-102",
+        "published_at": "2026-12-22",
+        "collected_at": "2026-12-22T09:30:00+09:00",
+        "document_type": "지침",
+        "version": 1,
+        "content_hash": "04122bf8946e44e3158bf37d01f2f41808e5e363b763f0bde137b3bcc27ada51",
+        "change_type": "created",
+        "content_ref": "sample://DOC-102/1"
+      },
+      "topic": "privacy",
+      "effective": "2026-12-31",
+      "summary": "개인정보의 수집 목적, 보관 기한, 파기 절차를 이용자가 확인할 수 있도록 안내하는지 점검하는 모의 기준입니다.",
+      "criteria": [
+        {
+          "id": "PST-01",
+          "article": "제1항",
+          "tag": "personal",
+          "question": "개인정보 수집 항목과 목적, 보관 기간이 구체적으로 안내되는가?",
+          "action": "서비스의 데이터 목록과 고지 항목을 대조합니다.",
+          "priority": "medium"
+        },
+        {
+          "id": "PST-02",
+          "article": "제2항",
+          "tag": "personal",
+          "question": "보관 기간이 지난 정보의 파기 절차가 문서화되어 있는가?",
+          "action": "파기 주기와 담당 업무를 확인하고 모의 확인 기록을 등록합니다.",
+          "priority": "high"
+        }
+      ],
+      "previous": []
+    },
+    {
+      "event": {
+        "source_id": "KP-SAMPLE",
+        "document_id": "DOC-103",
+        "title": "AI 위험관리 운영 기준",
+        "organization": "모의 AI정책센터",
+        "source_url": "https://example.invalid/DOC-103",
+        "published_at": "2026-12-19",
+        "collected_at": "2026-12-19T09:30:00+09:00",
+        "document_type": "고시",
+        "version": 2,
+        "content_hash": "c387e20ad8120dacd3fabaea7b8399bd5418d8e8c3e9d51e2b2bdaaee1503a4c",
+        "change_type": "updated",
+        "content_ref": "sample://DOC-103/2"
+      },
+      "topic": "ai",
+      "effective": "2026-12-29",
+      "summary": "AI 서비스의 잠재 위험을 식별하고 대응 절차를 확인하는 모의 운영 기준입니다. 이번 판본에서는 사람의 개입 절차와 생성형 AI 응답 위험 대응을 구체화했습니다.",
+      "criteria": [
+        {
+          "id": "ARM-01",
+          "article": "제1항",
+          "tag": "decision",
+          "question": "고영향 AI 해당성 검토에 필요한 서비스 용도와 사람의 개입 절차가 정리되어 있는가?",
+          "action": "추천 결과가 이용자에게 미치는 영향과 이의 제기 절차를 기록한 뒤, 해당성 판단 근거를 담당자에게 확인합니다.",
+          "priority": "high"
+        },
+        {
+          "id": "ARM-02",
+          "article": "제2항",
+          "tag": "generative",
+          "question": "부정확한 응답이 발생했을 때의 조치 절차가 문서화되어 있는가?",
+          "action": "합성 사례 기반 위험 검토와 대응 절차를 문서화합니다.",
+          "priority": "high"
+        }
+      ],
+      "previous": [
+        {
+          "source_id": "KP-SAMPLE",
+          "document_id": "DOC-103",
+          "title": "AI 위험관리 운영 기준",
+          "organization": "모의 AI정책센터",
+          "source_url": "https://example.invalid/DOC-103",
+          "published_at": "2026-10-28",
+          "collected_at": "2026-10-28T09:30:00+09:00",
+          "document_type": "고시",
+          "version": 1,
+          "content_hash": "0cb3d2fd2bcd234f1e25306833a3383d4c65dc97b6ca830f4627337dd7772a32",
+          "change_type": "created",
+          "content_ref": "sample://DOC-103/1"
+        }
+      ],
+      "history": [
+        {
+          "version": 1,
+          "summary": "자동화된 추천 과정의 위험 요소를 확인하는 모의 기준입니다.",
+          "effective": "2026-11-16",
+          "criteria": [
+            {
+              "id": "ARM-01",
+              "article": "제1항",
+              "tag": "decision",
+              "question": "자동화된 추천 과정의 위험 요소가 정리되어 있는가?",
+              "action": "추천 과정의 잠재 위험을 확인합니다.",
+              "priority": "high"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": {
+        "source_id": "KP-SAMPLE",
+        "document_id": "DOC-104",
+        "title": "클라우드 서비스 운영 보안 점검 기준",
+        "organization": "모의 디지털안전센터",
+        "source_url": "https://example.invalid/DOC-104",
+        "published_at": "2026-12-16",
+        "collected_at": "2026-12-16T09:30:00+09:00",
+        "document_type": "지침",
+        "version": 2,
+        "content_hash": "6b35dab6401ef7bcbe756a3f993ac5d39482b3de59b1032a83d9362f828c3966",
+        "change_type": "updated",
+        "content_ref": "sample://DOC-104/2"
+      },
+      "topic": "security",
+      "effective": "2027-01-08",
+      "summary": "관리 접근 권한을 검토할 수 있도록 담당자와 확인 주기가 문서화되어 있는지 살펴보는 모의 기준입니다. 이번 판본에서는 권한 부여 및 회수 절차를 구체화했습니다.",
+      "criteria": [
+        {
+          "id": "CSP-01",
+          "article": "제1항",
+          "tag": "cloud",
+          "question": "관리 접근 권한의 부여 및 회수 절차가 문서화되어 있는가?",
+          "action": "합성 역할별 권한 목록과 정기 검토 일정의 확인 기록을 등록합니다.",
+          "priority": "medium"
+        }
+      ],
+      "previous": [
+        {
+          "source_id": "KP-SAMPLE",
+          "document_id": "DOC-104",
+          "title": "클라우드 서비스 운영 보안 점검 기준",
+          "organization": "모의 디지털안전센터",
+          "source_url": "https://example.invalid/DOC-104",
+          "published_at": "2026-11-02",
+          "collected_at": "2026-11-02T09:30:00+09:00",
+          "document_type": "지침",
+          "version": 1,
+          "content_hash": "f7828381589f428d2f6c4168abf14c28803f44ef3dfd075a441f8563854c0035",
+          "change_type": "created",
+          "content_ref": "sample://DOC-104/1"
+        }
+      ],
+      "history": [
+        {
+          "version": 1,
+          "summary": "관리 권한 목록과 담당 업무를 문서화하는지 확인하는 모의 기준입니다.",
+          "effective": "2026-11-30",
+          "criteria": [
+            {
+              "id": "CSP-01",
+              "article": "제1항",
+              "tag": "cloud",
+              "question": "관리 권한 목록과 담당 업무를 확인할 수 있는가?",
+              "action": "합성 역할별 관리 권한 목록을 확인합니다.",
+              "priority": "low"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "event": {
+        "source_id": "KP-SAMPLE",
+        "document_id": "DOC-105",
+        "title": "공공 AI 서비스 제공 안내 지침",
+        "organization": "모의 공공혁신센터",
+        "source_url": "https://example.invalid/DOC-105",
+        "published_at": "2026-12-11",
+        "collected_at": "2026-12-11T09:30:00+09:00",
+        "document_type": "가이드라인",
+        "version": 1,
+        "content_hash": "c61ae74997c61a1c4a74f13790df52c15abcfe96bee61d3c9c3c21b4eb0adf2c",
+        "change_type": "created",
+        "content_ref": "sample://DOC-105/1"
+      },
+      "topic": "public",
+      "effective": "2027-01-15",
+      "summary": "공공 영역에서 AI 이용 및 담당자 문의 경로를 명확히 안내하는지 확인하는 모의 기준입니다.",
+      "criteria": [
+        {
+          "id": "PAS-01",
+          "article": "제1항",
+          "tag": "public",
+          "question": "이용자에게 제공 범위와 문의 채널이 안내되어 있는가?",
+          "action": "공공 서비스 이용 안내 문서와 문의 경로를 합성 화면에서 검토합니다.",
+          "priority": "medium"
+        }
+      ],
+      "previous": []
+    },
+    {
+      "event": {
+        "source_id": "KP-SAMPLE",
+        "document_id": "DOC-106",
+        "title": "생성형 AI 결과 검토 지침",
+        "organization": "모의 AI정책센터",
+        "source_url": "https://example.invalid/DOC-106",
+        "published_at": "2026-12-03",
+        "collected_at": "2026-12-03T09:30:00+09:00",
+        "document_type": "가이드라인",
+        "version": 1,
+        "content_hash": "8f67a6c042f8152fc7e42a4f9fe087a86c57fc9d0093d8b1f9cbeca91359e8f2",
+        "change_type": "created",
+        "content_ref": "sample://DOC-106/1"
+      },
+      "topic": "ai",
+      "effective": "2026-12-28",
+      "summary": "생성형 AI 결과의 검토 역할과 검증 절차를 확인하는 모의 기준입니다.",
+      "criteria": [
+        {
+          "id": "GAI-01",
+          "article": "제1항",
+          "tag": "generative",
+          "question": "생성 결과의 사실 확인 절차와 검토 담당자가 지정되어 있는가?",
+          "action": "합성 예제에 대한 수동 검토 항목과 확인 기록을 마련합니다.",
+          "priority": "medium"
+        }
+      ],
+      "previous": []
+    },
+    {
+      "event": {
+        "source_id": "KP-SAMPLE",
+        "document_id": "DOC-107",
+        "title": "개인정보 최소 수집 운영 기준",
+        "organization": "모의 개인정보정책센터",
+        "source_url": "https://example.invalid/DOC-107",
+        "published_at": "2026-11-25",
+        "collected_at": "2026-11-25T09:30:00+09:00",
+        "document_type": "지침",
+        "version": 1,
+        "content_hash": "60fc0940842d214f07904031811cf2458895d2dad32f3c6981cb36650d2cb784",
+        "change_type": "created",
+        "content_ref": "sample://DOC-107/1"
+      },
+      "topic": "privacy",
+      "effective": "2026-12-18",
+      "summary": "서비스 제공에 필요한 정보의 범위를 문서화하는지 확인하는 모의 기준입니다.",
+      "criteria": [
+        {
+          "id": "PMS-01",
+          "article": "제1항",
+          "tag": "personal",
+          "question": "수집 정보별 필요성과 사용 목적을 주기적으로 검토하는가?",
+          "action": "합성 데이터 항목 목록에 목적과 검토 주기를 기록합니다.",
+          "priority": "high"
+        }
+      ],
+      "previous": []
+    },
+    {
+      "event": {
+        "source_id": "KP-SAMPLE",
+        "document_id": "DOC-108",
+        "title": "클라우드 서비스 변경관리 기준",
+        "organization": "모의 디지털안전센터",
+        "source_url": "https://example.invalid/DOC-108",
+        "published_at": "2026-11-12",
+        "collected_at": "2026-11-12T09:30:00+09:00",
+        "document_type": "고시",
+        "version": 1,
+        "content_hash": "529f56a9eeab4ff61dad26ae0437a2bd56d8e9b6a5a73d4cc6bcf46ef62589bf",
+        "change_type": "created",
+        "content_ref": "sample://DOC-108/1"
+      },
+      "topic": "security",
+      "effective": "2026-12-23",
+      "summary": "배포 및 설정 변경 이력의 검토 절차와 예외 대응 계획을 준비하는 모의 기준입니다.",
+      "criteria": [
+        {
+          "id": "CCM-01",
+          "article": "제1항",
+          "tag": "cloud",
+          "question": "변경 요청별 검토와 승인 기록을 확인할 수 있는가?",
+          "action": "합성 변경 요청에 대한 검토 및 승인 절차를 확인합니다.",
+          "priority": "medium"
+        },
+        {
+          "id": "CCM-02",
+          "article": "제2항",
+          "tag": "cloud",
+          "question": "이상 발생 시 복구 절차의 점검 주기가 정의되어 있는가?",
+          "action": "복구 절차와 모의 점검 일정의 기록을 마련합니다.",
+          "priority": "high"
+        }
+      ],
+      "previous": []
+    },
+    {
+      "event": {
+        "source_id": "KP-SAMPLE",
+        "document_id": "DOC-109",
+        "title": "자동화 추천 공정성 검토 지침",
+        "organization": "모의 AI정책센터",
+        "source_url": "https://example.invalid/DOC-109",
+        "published_at": "2026-10-29",
+        "collected_at": "2026-10-29T09:30:00+09:00",
+        "document_type": "가이드라인",
+        "version": 1,
+        "content_hash": "2823473415ab34bf03c58b87ba839d2868116abbaf84ceaba96e53123c8676e1",
+        "change_type": "created",
+        "content_ref": "sample://DOC-109/1"
+      },
+      "topic": "ai",
+      "effective": "2026-12-21",
+      "summary": "자동화 추천의 잠재 편향 및 점검 절차를 확인하는 모의 기준입니다.",
+      "criteria": [
+        {
+          "id": "AFR-01",
+          "article": "제1항",
+          "tag": "decision",
+          "question": "추천 결과의 차이를 검토하는 합성 사례와 담당자가 지정되어 있는가?",
+          "action": "합성 사례에서 고려할 검토 항목과 수동 검토 절차를 정리합니다.",
+          "priority": "high"
+        }
+      ],
+      "previous": []
+    },
+    {
+      "event": {
+        "source_id": "KP-SAMPLE",
+        "document_id": "DOC-110",
+        "title": "공공 디지털 서비스 이용 지원 기준",
+        "organization": "모의 공공혁신센터",
+        "source_url": "https://example.invalid/DOC-110",
+        "published_at": "2026-10-20",
+        "collected_at": "2026-10-20T09:30:00+09:00",
+        "document_type": "지침",
+        "version": 1,
+        "content_hash": "1e23c781b3524d66628d8bd127bf326bf0a1bb1c69375cae91cc910ca78fc47c",
+        "change_type": "created",
+        "content_ref": "sample://DOC-110/1"
+      },
+      "topic": "public",
+      "effective": "2026-12-20",
+      "summary": "공공 디지털 서비스의 이용 지원 절차와 의견 처리 이력을 확인하는 모의 기준입니다.",
+      "criteria": [
+        {
+          "id": "PDS-01",
+          "article": "제1항",
+          "tag": "public",
+          "question": "서비스 이용 곤란 시 도움을 받을 수 있는 절차가 마련되어 있는가?",
+          "action": "이용 지원 요청 경로와 처리 절차를 검토합니다.",
+          "priority": "medium"
+        },
+        {
+          "id": "PDS-02",
+          "article": "제2항",
+          "tag": "public",
+          "question": "이용자 의견의 검토 결과를 기록하는 절차가 정의되어 있는가?",
+          "action": "합성 이용 의견을 바탕으로 검토 기록 양식을 마련합니다.",
+          "priority": "low"
+        }
+      ],
+      "previous": []
+    },
+    {
+      "event": {
+        "source_id": "KP-SAMPLE",
+        "document_id": "DOC-111",
+        "title": "AI 서비스 책임관리 운영 지침",
+        "organization": "모의 AI정책센터",
+        "source_url": "https://example.invalid/DOC-111",
+        "published_at": "2026-10-05",
+        "collected_at": "2026-10-05T09:30:00+09:00",
+        "document_type": "지침",
+        "version": 1,
+        "content_hash": "5e813a477e576dccc2e5c8d3e0cce78ba5a4b8ce78ffb383fdc9a1b2bff0ba0e",
+        "change_type": "created",
+        "content_ref": "sample://DOC-111/1"
+      },
+      "topic": "ai",
+      "effective": "2026-12-15",
+      "summary": "서비스의 위험 검토 책임과 정기 점검 역할을 확인하는 모의 기준입니다.",
+      "criteria": [
+        {
+          "id": "AOR-01",
+          "article": "제1항",
+          "tag": "generative",
+          "question": "서비스 신뢰성 점검 주기와 담당 업무가 문서화되어 있는가?",
+          "action": "합성 점검 기준표와 위험 검토 일정 기록을 마련합니다.",
+          "priority": "medium"
+        },
+        {
+          "id": "AOR-02",
+          "article": "제2항",
+          "tag": "decision",
+          "question": "추천 정책 변경을 검토하는 역할과 책임이 문서화되어 있는가?",
+          "action": "추천 정책 변경에 대한 검토 단계와 승인 역할을 정리합니다.",
+          "priority": "medium"
+        }
+      ],
+      "previous": []
+    }
+  ],
+  "reviews": [
+    {
+      "id": "REV-001",
+      "service": "SVC-001",
+      "document": "DOC-101",
+      "criterion": "AIT-01",
+      "version": 2,
+      "team": "product",
+      "due": "2026-12-30",
+      "stage": "doing",
+      "evidence": []
+    },
+    {
+      "id": "REV-002",
+      "service": "SVC-002",
+      "document": "DOC-101",
+      "criterion": "AIT-02",
+      "version": 2,
+      "team": "legal",
+      "due": "2026-12-30",
+      "stage": "todo",
+      "evidence": []
+    },
+    {
+      "id": "REV-003",
+      "service": "SVC-003",
+      "document": "DOC-101",
+      "criterion": "AIT-01",
+      "version": 2,
+      "team": "engineering",
+      "due": "2027-01-02",
+      "stage": "doing",
+      "evidence": [
+        {
+          "id": "EVD-001",
+          "kind": "notice",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "REV-004",
+      "service": "SVC-004",
+      "document": "DOC-101",
+      "criterion": "AIT-01",
+      "version": 2,
+      "team": "operations",
+      "due": "2027-01-02",
+      "stage": "todo",
+      "evidence": []
+    },
+    {
+      "id": "REV-005",
+      "service": "SVC-004",
+      "document": "DOC-101",
+      "criterion": "AIT-02",
+      "version": 2,
+      "team": "operations",
+      "due": "2027-01-04",
+      "stage": "todo",
+      "evidence": []
+    },
+    {
+      "id": "REV-006",
+      "service": "SVC-005",
+      "document": "DOC-101",
+      "criterion": "AIT-01",
+      "version": 2,
+      "team": "product",
+      "due": "2027-01-02",
+      "stage": "todo",
+      "evidence": []
+    },
+    {
+      "id": "REV-007",
+      "service": "SVC-001",
+      "document": "DOC-102",
+      "criterion": "PST-01",
+      "version": 1,
+      "team": "legal",
+      "due": "2027-01-02",
+      "stage": "todo",
+      "evidence": []
+    },
+    {
+      "id": "REV-008",
+      "service": "SVC-001",
+      "document": "DOC-102",
+      "criterion": "PST-02",
+      "version": 1,
+      "team": "legal",
+      "due": "2027-01-04",
+      "stage": "todo",
+      "evidence": []
+    },
+    {
+      "id": "REV-009",
+      "service": "SVC-002",
+      "document": "DOC-102",
+      "criterion": "PST-01",
+      "version": 1,
+      "team": "legal",
+      "due": "2026-12-30",
+      "stage": "todo",
+      "evidence": []
+    },
+    {
+      "id": "REV-010",
+      "service": "SVC-002",
+      "document": "DOC-102",
+      "criterion": "PST-02",
+      "version": 1,
+      "team": "legal",
+      "due": "2026-12-31",
+      "stage": "todo",
+      "evidence": []
+    },
+    {
+      "id": "REV-011",
+      "service": "SVC-004",
+      "document": "DOC-102",
+      "criterion": "PST-01",
+      "version": 1,
+      "team": "legal",
+      "due": "2026-12-28",
+      "stage": "doing",
+      "evidence": [
+        {
+          "id": "EVD-003",
+          "kind": "notice",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "REV-012",
+      "service": "SVC-004",
+      "document": "DOC-102",
+      "criterion": "PST-02",
+      "version": 1,
+      "team": "legal",
+      "due": "2027-01-07",
+      "stage": "doing",
+      "evidence": []
+    },
+    {
+      "id": "REV-013",
+      "service": "SVC-005",
+      "document": "DOC-102",
+      "criterion": "PST-01",
+      "version": 1,
+      "team": "legal",
+      "due": "2027-01-07",
+      "stage": "doing",
+      "evidence": []
+    },
+    {
+      "id": "REV-014",
+      "service": "SVC-005",
+      "document": "DOC-102",
+      "criterion": "PST-02",
+      "version": 1,
+      "team": "legal",
+      "due": "2027-01-07",
+      "stage": "todo",
+      "evidence": []
+    },
+    {
+      "id": "REV-015",
+      "service": "SVC-001",
+      "document": "DOC-103",
+      "criterion": "ARM-02",
+      "version": 2,
+      "team": "product",
+      "due": "2026-12-28",
+      "stage": "todo",
+      "evidence": []
+    },
+    {
+      "id": "REV-016",
+      "service": "SVC-002",
+      "document": "DOC-103",
+      "criterion": "ARM-01",
+      "version": 2,
+      "team": "legal",
+      "due": "2026-12-29",
+      "stage": "done",
+      "evidence": [
+        {
+          "id": "EVD-007",
+          "kind": "procedure",
+          "date": "2026-12-20"
+        },
+        {
+          "id": "EVD-008",
+          "kind": "procedure",
+          "date": "2026-12-21"
+        }
+      ]
+    },
+    {
+      "id": "REV-017",
+      "service": "SVC-003",
+      "document": "DOC-103",
+      "criterion": "ARM-02",
+      "version": 2,
+      "team": "engineering",
+      "due": "2026-12-31",
+      "stage": "doing",
+      "evidence": []
+    },
+    {
+      "id": "REV-018",
+      "service": "SVC-004",
+      "document": "DOC-103",
+      "criterion": "ARM-01",
+      "version": 2,
+      "team": "operations",
+      "due": "2027-01-05",
+      "stage": "done",
+      "evidence": [
+        {
+          "id": "EVD-009",
+          "kind": "record",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    {
+      "id": "REV-019",
+      "service": "SVC-004",
+      "document": "DOC-103",
+      "criterion": "ARM-02",
+      "version": 2,
+      "team": "operations",
+      "due": "2027-01-05",
+      "stage": "todo",
+      "evidence": []
+    },
+    {
+      "id": "REV-020",
+      "service": "SVC-005",
+      "document": "DOC-103",
+      "criterion": "ARM-02",
+      "version": 2,
+      "team": "product",
+      "due": "2027-01-02",
+      "stage": "doing",
+      "evidence": []
+    },
+    {
+      "id": "REV-021",
+      "service": "SVC-001",
+      "document": "DOC-104",
+      "criterion": "CSP-01",
+      "version": 2,
+      "team": "security",
+      "due": "2027-01-12",
+      "stage": "done",
+      "evidence": [
+        {
+          "id": "EVD-010",
+          "kind": "procedure",
+          "date": "2026-12-18"
+        },
+        {
+          "id": "EVD-011",
+          "kind": "procedure",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    {
+      "id": "REV-022",
+      "service": "SVC-003",
+      "document": "DOC-104",
+      "criterion": "CSP-01",
+      "version": 2,
+      "team": "security",
+      "due": "2027-01-08",
+      "stage": "doing",
+      "evidence": []
+    },
+    {
+      "id": "REV-023",
+      "service": "SVC-004",
+      "document": "DOC-104",
+      "criterion": "CSP-01",
+      "version": 2,
+      "team": "security",
+      "due": "2027-01-08",
+      "stage": "todo",
+      "evidence": []
+    },
+    {
+      "id": "REV-024",
+      "service": "SVC-004",
+      "document": "DOC-105",
+      "criterion": "PAS-01",
+      "version": 1,
+      "team": "operations",
+      "due": "2027-01-12",
+      "stage": "doing",
+      "evidence": []
+    },
+    {
+      "id": "REV-025",
+      "service": "SVC-001",
+      "document": "DOC-106",
+      "criterion": "GAI-01",
+      "version": 1,
+      "team": "product",
+      "due": "2026-12-30",
+      "stage": "done",
+      "evidence": [
+        {
+          "id": "EVD-012",
+          "kind": "procedure",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    {
+      "id": "REV-026",
+      "service": "SVC-003",
+      "document": "DOC-106",
+      "criterion": "GAI-01",
+      "version": 1,
+      "team": "engineering",
+      "due": "2026-12-30",
+      "stage": "done",
+      "evidence": [
+        {
+          "id": "EVD-013",
+          "kind": "assessment",
+          "date": "2026-12-09"
+        }
+      ]
+    },
+    {
+      "id": "REV-027",
+      "service": "SVC-004",
+      "document": "DOC-106",
+      "criterion": "GAI-01",
+      "version": 1,
+      "team": "operations",
+      "due": "2026-12-28",
+      "stage": "doing",
+      "evidence": []
+    },
+    {
+      "id": "REV-028",
+      "service": "SVC-005",
+      "document": "DOC-106",
+      "criterion": "GAI-01",
+      "version": 1,
+      "team": "product",
+      "due": "2026-12-28",
+      "stage": "todo",
+      "evidence": []
+    },
+    {
+      "id": "REV-029",
+      "service": "SVC-001",
+      "document": "DOC-107",
+      "criterion": "PMS-01",
+      "version": 1,
+      "team": "legal",
+      "due": "2026-12-20",
+      "stage": "doing",
+      "evidence": []
+    },
+    {
+      "id": "REV-030",
+      "service": "SVC-002",
+      "document": "DOC-107",
+      "criterion": "PMS-01",
+      "version": 1,
+      "team": "legal",
+      "due": "2026-12-18",
+      "stage": "done",
+      "evidence": [
+        {
+          "id": "EVD-014",
+          "kind": "record",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    {
+      "id": "REV-031",
+      "service": "SVC-004",
+      "document": "DOC-107",
+      "criterion": "PMS-01",
+      "version": 1,
+      "team": "legal",
+      "due": "2026-12-18",
+      "stage": "done",
+      "evidence": [
+        {
+          "id": "EVD-015",
+          "kind": "procedure",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "id": "REV-032",
+      "service": "SVC-005",
+      "document": "DOC-107",
+      "criterion": "PMS-01",
+      "version": 1,
+      "team": "legal",
+      "due": "2026-12-18",
+      "stage": "todo",
+      "evidence": []
+    },
+    {
+      "id": "REV-033",
+      "service": "SVC-001",
+      "document": "DOC-108",
+      "criterion": "CCM-01",
+      "version": 1,
+      "team": "security",
+      "due": "2026-12-22",
+      "stage": "done",
+      "evidence": [
+        {
+          "id": "EVD-016",
+          "kind": "procedure",
+          "date": "2026-11-13"
+        }
+      ]
+    },
+    {
+      "id": "REV-034",
+      "service": "SVC-001",
+      "document": "DOC-108",
+      "criterion": "CCM-02",
+      "version": 1,
+      "team": "security",
+      "due": "2026-12-23",
+      "stage": "done",
+      "evidence": [
+        {
+          "id": "EVD-017",
+          "kind": "record",
+          "date": "2026-11-13"
+        },
+        {
+          "id": "EVD-004",
+          "kind": "record",
+          "date": "2026-11-19"
+        }
+      ]
+    },
+    {
+      "id": "REV-035",
+      "service": "SVC-003",
+      "document": "DOC-108",
+      "criterion": "CCM-01",
+      "version": 1,
+      "team": "security",
+      "due": "2026-12-30",
+      "stage": "done",
+      "evidence": [
+        {
+          "id": "EVD-018",
+          "kind": "procedure",
+          "date": "2026-11-16"
+        }
+      ]
+    },
+    {
+      "id": "REV-036",
+      "service": "SVC-003",
+      "document": "DOC-108",
+      "criterion": "CCM-02",
+      "version": 1,
+      "team": "security",
+      "due": "2026-12-23",
+      "stage": "done",
+      "evidence": [
+        {
+          "id": "EVD-019",
+          "kind": "assessment",
+          "date": "2026-11-16"
+        },
+        {
+          "id": "EVD-020",
+          "kind": "procedure",
+          "date": "2026-11-17"
+        }
+      ]
+    },
+    {
+      "id": "REV-037",
+      "service": "SVC-004",
+      "document": "DOC-108",
+      "criterion": "CCM-01",
+      "version": 1,
+      "team": "security",
+      "due": "2026-12-22",
+      "stage": "done",
+      "evidence": [
+        {
+          "id": "EVD-005",
+          "kind": "procedure",
+          "date": "2026-11-24"
+        },
+        {
+          "id": "EVD-006",
+          "kind": "procedure",
+          "date": "2026-11-25"
+        }
+      ]
+    },
+    {
+      "id": "REV-038",
+      "service": "SVC-004",
+      "document": "DOC-108",
+      "criterion": "CCM-02",
+      "version": 1,
+      "team": "security",
+      "due": "2026-12-25",
+      "stage": "done",
+      "evidence": [
+        {
+          "id": "EVD-021",
+          "kind": "procedure",
+          "date": "2026-11-20"
+        }
+      ]
+    },
+    {
+      "id": "REV-039",
+      "service": "SVC-002",
+      "document": "DOC-109",
+      "criterion": "AFR-01",
+      "version": 1,
+      "team": "legal",
+      "due": "2026-12-20",
+      "stage": "done",
+      "evidence": [
+        {
+          "id": "EVD-002",
+          "kind": "assessment",
+          "date": "2026-11-04"
+        }
+      ]
+    },
+    {
+      "id": "REV-040",
+      "service": "SVC-004",
+      "document": "DOC-109",
+      "criterion": "AFR-01",
+      "version": 1,
+      "team": "operations",
+      "due": "2026-12-20",
+      "stage": "done",
+      "evidence": [
+        {
+          "id": "EVD-022",
+          "kind": "assessment",
+          "date": "2026-11-06"
+        }
+      ]
+    },
+    {
+      "id": "REV-041",
+      "service": "SVC-004",
+      "document": "DOC-110",
+      "criterion": "PDS-01",
+      "version": 1,
+      "team": "operations",
+      "due": "2026-12-17",
+      "stage": "done",
+      "evidence": [
+        {
+          "id": "EVD-023",
+          "kind": "procedure",
+          "date": "2026-10-29"
+        }
+      ]
+    },
+    {
+      "id": "REV-042",
+      "service": "SVC-004",
+      "document": "DOC-110",
+      "criterion": "PDS-02",
+      "version": 1,
+      "team": "operations",
+      "due": "2026-12-27",
+      "stage": "done",
+      "evidence": [
+        {
+          "id": "EVD-024",
+          "kind": "assessment",
+          "date": "2026-10-31"
+        }
+      ]
+    },
+    {
+      "id": "REV-043",
+      "service": "SVC-001",
+      "document": "DOC-111",
+      "criterion": "AOR-01",
+      "version": 1,
+      "team": "product",
+      "due": "2026-12-14",
+      "stage": "doing",
+      "evidence": [
+        {
+          "id": "EVD-025",
+          "kind": "assessment",
+          "date": "2026-10-10"
+        }
+      ]
+    },
+    {
+      "id": "REV-044",
+      "service": "SVC-002",
+      "document": "DOC-111",
+      "criterion": "AOR-02",
+      "version": 1,
+      "team": "legal",
+      "due": "2026-12-15",
+      "stage": "done",
+      "evidence": [
+        {
+          "id": "EVD-026",
+          "kind": "assessment",
+          "date": "2026-10-12"
+        }
+      ]
+    },
+    {
+      "id": "REV-045",
+      "service": "SVC-003",
+      "document": "DOC-111",
+      "criterion": "AOR-01",
+      "version": 1,
+      "team": "engineering",
+      "due": "2026-12-15",
+      "stage": "done",
+      "evidence": [
+        {
+          "id": "EVD-027",
+          "kind": "record",
+          "date": "2026-10-15"
+        }
+      ]
+    },
+    {
+      "id": "REV-046",
+      "service": "SVC-004",
+      "document": "DOC-111",
+      "criterion": "AOR-01",
+      "version": 1,
+      "team": "operations",
+      "due": "2026-12-22",
+      "stage": "done",
+      "evidence": [
+        {
+          "id": "EVD-028",
+          "kind": "record",
+          "date": "2026-10-23"
+        }
+      ]
+    },
+    {
+      "id": "REV-047",
+      "service": "SVC-004",
+      "document": "DOC-111",
+      "criterion": "AOR-02",
+      "version": 1,
+      "team": "operations",
+      "due": "2026-12-19",
+      "stage": "done",
+      "evidence": [
+        {
+          "id": "EVD-029",
+          "kind": "record",
+          "date": "2026-10-26"
+        },
+        {
+          "id": "EVD-030",
+          "kind": "record",
+          "date": "2026-10-27"
+        }
+      ]
+    },
+    {
+      "id": "REV-048",
+      "service": "SVC-005",
+      "document": "DOC-111",
+      "criterion": "AOR-01",
+      "version": 1,
+      "team": "product",
+      "due": "2026-12-22",
+      "stage": "done",
+      "evidence": [
+        {
+          "id": "EVD-031",
+          "kind": "assessment",
+          "date": "2026-10-18"
+        },
+        {
+          "id": "EVD-032",
+          "kind": "record",
+          "date": "2026-10-21"
+        }
+      ]
+    }
+  ],
+  "activities": [
+    {
+      "date": "2026-12-26",
+      "kind": "review",
+      "ref": "REV-001",
+      "version": 2,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "evidence",
+      "ref": "REV-003",
+      "version": 2,
+      "evidence": "EVD-001"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "evidence",
+      "ref": "REV-011",
+      "version": 1,
+      "evidence": "EVD-003"
+    },
+    {
+      "date": "2026-12-25",
+      "kind": "review",
+      "ref": "REV-018",
+      "version": 2,
+      "stage": "done"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "review",
+      "ref": "REV-003",
+      "version": 2,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "evidence",
+      "ref": "REV-018",
+      "version": 2,
+      "evidence": "EVD-009"
+    },
+    {
+      "date": "2026-12-24",
+      "kind": "import",
+      "ref": "DOC-101",
+      "version": 2
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "review",
+      "ref": "REV-011",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-12-23",
+      "kind": "review",
+      "ref": "REV-013",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "review",
+      "ref": "REV-012",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "review",
+      "ref": "REV-016",
+      "version": 2,
+      "stage": "done"
+    },
+    {
+      "date": "2026-12-22",
+      "kind": "import",
+      "ref": "DOC-102",
+      "version": 1
+    },
+    {
+      "date": "2026-12-21",
+      "kind": "evidence",
+      "ref": "REV-016",
+      "version": 2,
+      "evidence": "EVD-008"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "review",
+      "ref": "REV-020",
+      "version": 2,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-12-20",
+      "kind": "evidence",
+      "ref": "REV-016",
+      "version": 2,
+      "evidence": "EVD-007"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "review",
+      "ref": "REV-018",
+      "version": 2,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "review",
+      "ref": "REV-021",
+      "version": 2,
+      "stage": "done"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "review",
+      "ref": "REV-017",
+      "version": 2,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "review",
+      "ref": "REV-016",
+      "version": 2,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "evidence",
+      "ref": "REV-021",
+      "version": 2,
+      "evidence": "EVD-011"
+    },
+    {
+      "date": "2026-12-19",
+      "kind": "import",
+      "ref": "DOC-103",
+      "version": 2
+    },
+    {
+      "date": "2026-12-18",
+      "kind": "evidence",
+      "ref": "REV-021",
+      "version": 2,
+      "evidence": "EVD-010"
+    },
+    {
+      "date": "2026-12-17",
+      "kind": "review",
+      "ref": "REV-022",
+      "version": 2,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "review",
+      "ref": "REV-021",
+      "version": 2,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-12-16",
+      "kind": "import",
+      "ref": "DOC-104",
+      "version": 2
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "review",
+      "ref": "REV-024",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "review",
+      "ref": "REV-026",
+      "version": 1,
+      "stage": "done"
+    },
+    {
+      "date": "2026-12-11",
+      "kind": "import",
+      "ref": "DOC-105",
+      "version": 1
+    },
+    {
+      "date": "2026-12-09",
+      "kind": "evidence",
+      "ref": "REV-026",
+      "version": 1,
+      "evidence": "EVD-013"
+    },
+    {
+      "date": "2026-12-08",
+      "kind": "review",
+      "ref": "REV-027",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "review",
+      "ref": "REV-025",
+      "version": 1,
+      "stage": "done"
+    },
+    {
+      "date": "2026-12-05",
+      "kind": "evidence",
+      "ref": "REV-025",
+      "version": 1,
+      "evidence": "EVD-012"
+    },
+    {
+      "date": "2026-12-04",
+      "kind": "review",
+      "ref": "REV-026",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "review",
+      "ref": "REV-025",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-12-03",
+      "kind": "import",
+      "ref": "DOC-106",
+      "version": 1
+    },
+    {
+      "date": "2026-12-02",
+      "kind": "review",
+      "ref": "REV-031",
+      "version": 1,
+      "stage": "done"
+    },
+    {
+      "date": "2026-12-01",
+      "kind": "evidence",
+      "ref": "REV-031",
+      "version": 1,
+      "evidence": "EVD-015"
+    },
+    {
+      "date": "2026-11-30",
+      "kind": "review",
+      "ref": "REV-030",
+      "version": 1,
+      "stage": "done"
+    },
+    {
+      "date": "2026-11-29",
+      "kind": "evidence",
+      "ref": "REV-030",
+      "version": 1,
+      "evidence": "EVD-014"
+    },
+    {
+      "date": "2026-11-28",
+      "kind": "review",
+      "ref": "REV-031",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-11-26",
+      "kind": "review",
+      "ref": "REV-030",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-11-26",
+      "kind": "review",
+      "ref": "REV-037",
+      "version": 1,
+      "stage": "done"
+    },
+    {
+      "date": "2026-11-25",
+      "kind": "review",
+      "ref": "REV-029",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-11-25",
+      "kind": "evidence",
+      "ref": "REV-037",
+      "version": 1,
+      "evidence": "EVD-006"
+    },
+    {
+      "date": "2026-11-25",
+      "kind": "import",
+      "ref": "DOC-107",
+      "version": 1
+    },
+    {
+      "date": "2026-11-24",
+      "kind": "evidence",
+      "ref": "REV-037",
+      "version": 1,
+      "evidence": "EVD-005"
+    },
+    {
+      "date": "2026-11-22",
+      "kind": "review",
+      "ref": "REV-038",
+      "version": 1,
+      "stage": "done"
+    },
+    {
+      "date": "2026-11-20",
+      "kind": "evidence",
+      "ref": "REV-038",
+      "version": 1,
+      "evidence": "EVD-021"
+    },
+    {
+      "date": "2026-11-20",
+      "kind": "review",
+      "ref": "REV-034",
+      "version": 1,
+      "stage": "done"
+    },
+    {
+      "date": "2026-11-19",
+      "kind": "evidence",
+      "ref": "REV-034",
+      "version": 1,
+      "evidence": "EVD-004"
+    },
+    {
+      "date": "2026-11-18",
+      "kind": "review",
+      "ref": "REV-038",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-11-18",
+      "kind": "review",
+      "ref": "REV-036",
+      "version": 1,
+      "stage": "done"
+    },
+    {
+      "date": "2026-11-17",
+      "kind": "review",
+      "ref": "REV-037",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-11-17",
+      "kind": "evidence",
+      "ref": "REV-036",
+      "version": 1,
+      "evidence": "EVD-020"
+    },
+    {
+      "date": "2026-11-16",
+      "kind": "evidence",
+      "ref": "REV-036",
+      "version": 1,
+      "evidence": "EVD-019"
+    },
+    {
+      "date": "2026-11-16",
+      "kind": "review",
+      "ref": "REV-035",
+      "version": 1,
+      "stage": "done"
+    },
+    {
+      "date": "2026-11-16",
+      "kind": "evidence",
+      "ref": "REV-035",
+      "version": 1,
+      "evidence": "EVD-018"
+    },
+    {
+      "date": "2026-11-15",
+      "kind": "review",
+      "ref": "REV-033",
+      "version": 1,
+      "stage": "done"
+    },
+    {
+      "date": "2026-11-13",
+      "kind": "review",
+      "ref": "REV-036",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-11-13",
+      "kind": "review",
+      "ref": "REV-035",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-11-13",
+      "kind": "evidence",
+      "ref": "REV-034",
+      "version": 1,
+      "evidence": "EVD-017"
+    },
+    {
+      "date": "2026-11-13",
+      "kind": "evidence",
+      "ref": "REV-033",
+      "version": 1,
+      "evidence": "EVD-016"
+    },
+    {
+      "date": "2026-11-12",
+      "kind": "review",
+      "ref": "REV-034",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-11-12",
+      "kind": "review",
+      "ref": "REV-033",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-11-12",
+      "kind": "import",
+      "ref": "DOC-108",
+      "version": 1
+    },
+    {
+      "date": "2026-11-07",
+      "kind": "review",
+      "ref": "REV-040",
+      "version": 1,
+      "stage": "done"
+    },
+    {
+      "date": "2026-11-06",
+      "kind": "evidence",
+      "ref": "REV-040",
+      "version": 1,
+      "evidence": "EVD-022"
+    },
+    {
+      "date": "2026-11-05",
+      "kind": "review",
+      "ref": "REV-039",
+      "version": 1,
+      "stage": "done"
+    },
+    {
+      "date": "2026-11-04",
+      "kind": "evidence",
+      "ref": "REV-039",
+      "version": 1,
+      "evidence": "EVD-002"
+    },
+    {
+      "date": "2026-11-02",
+      "kind": "review",
+      "ref": "REV-042",
+      "version": 1,
+      "stage": "done"
+    },
+    {
+      "date": "2026-11-02",
+      "kind": "import",
+      "ref": "DOC-104",
+      "version": 1
+    },
+    {
+      "date": "2026-11-01",
+      "kind": "review",
+      "ref": "REV-040",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-10-31",
+      "kind": "evidence",
+      "ref": "REV-042",
+      "version": 1,
+      "evidence": "EVD-024"
+    },
+    {
+      "date": "2026-10-30",
+      "kind": "review",
+      "ref": "REV-039",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-10-29",
+      "kind": "review",
+      "ref": "REV-041",
+      "version": 1,
+      "stage": "done"
+    },
+    {
+      "date": "2026-10-29",
+      "kind": "evidence",
+      "ref": "REV-041",
+      "version": 1,
+      "evidence": "EVD-023"
+    },
+    {
+      "date": "2026-10-29",
+      "kind": "import",
+      "ref": "DOC-109",
+      "version": 1
+    },
+    {
+      "date": "2026-10-28",
+      "kind": "review",
+      "ref": "REV-047",
+      "version": 1,
+      "stage": "done"
+    },
+    {
+      "date": "2026-10-28",
+      "kind": "import",
+      "ref": "DOC-103",
+      "version": 1
+    },
+    {
+      "date": "2026-10-27",
+      "kind": "review",
+      "ref": "REV-042",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-10-27",
+      "kind": "evidence",
+      "ref": "REV-047",
+      "version": 1,
+      "evidence": "EVD-030"
+    },
+    {
+      "date": "2026-10-27",
+      "kind": "review",
+      "ref": "REV-046",
+      "version": 1,
+      "stage": "done"
+    },
+    {
+      "date": "2026-10-26",
+      "kind": "evidence",
+      "ref": "REV-047",
+      "version": 1,
+      "evidence": "EVD-029"
+    },
+    {
+      "date": "2026-10-25",
+      "kind": "review",
+      "ref": "REV-048",
+      "version": 1,
+      "stage": "done"
+    },
+    {
+      "date": "2026-10-24",
+      "kind": "review",
+      "ref": "REV-041",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-10-23",
+      "kind": "evidence",
+      "ref": "REV-046",
+      "version": 1,
+      "evidence": "EVD-028"
+    },
+    {
+      "date": "2026-10-21",
+      "kind": "review",
+      "ref": "REV-047",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-10-21",
+      "kind": "evidence",
+      "ref": "REV-048",
+      "version": 1,
+      "evidence": "EVD-032"
+    },
+    {
+      "date": "2026-10-20",
+      "kind": "review",
+      "ref": "REV-046",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-10-20",
+      "kind": "import",
+      "ref": "DOC-110",
+      "version": 1
+    },
+    {
+      "date": "2026-10-18",
+      "kind": "evidence",
+      "ref": "REV-048",
+      "version": 1,
+      "evidence": "EVD-031"
+    },
+    {
+      "date": "2026-10-16",
+      "kind": "review",
+      "ref": "REV-045",
+      "version": 1,
+      "stage": "done"
+    },
+    {
+      "date": "2026-10-15",
+      "kind": "evidence",
+      "ref": "REV-045",
+      "version": 1,
+      "evidence": "EVD-027"
+    },
+    {
+      "date": "2026-10-14",
+      "kind": "review",
+      "ref": "REV-048",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-10-13",
+      "kind": "review",
+      "ref": "REV-045",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-10-12",
+      "kind": "review",
+      "ref": "REV-044",
+      "version": 1,
+      "stage": "done"
+    },
+    {
+      "date": "2026-10-12",
+      "kind": "evidence",
+      "ref": "REV-044",
+      "version": 1,
+      "evidence": "EVD-026"
+    },
+    {
+      "date": "2026-10-10",
+      "kind": "evidence",
+      "ref": "REV-043",
+      "version": 1,
+      "evidence": "EVD-025"
+    },
+    {
+      "date": "2026-10-10",
+      "kind": "review",
+      "ref": "REV-043",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-10-07",
+      "kind": "review",
+      "ref": "REV-044",
+      "version": 1,
+      "stage": "doing"
+    },
+    {
+      "date": "2026-10-05",
+      "kind": "import",
+      "ref": "DOC-111",
+      "version": 1
+    },
+    {
+      "date": "2026-10-05",
+      "kind": "import",
+      "ref": "DOC-101",
+      "version": 1
+    },
+    {
+      "date": "2026-10-05",
+      "kind": "service",
+      "ref": "SVC-005"
+    },
+    {
+      "date": "2026-10-05",
+      "kind": "service",
+      "ref": "SVC-004"
+    },
+    {
+      "date": "2026-10-05",
+      "kind": "service",
+      "ref": "SVC-003"
+    },
+    {
+      "date": "2026-10-05",
+      "kind": "service",
+      "ref": "SVC-002"
+    },
+    {
+      "date": "2026-10-05",
+      "kind": "service",
+      "ref": "SVC-001"
+    }
+  ]
+}
