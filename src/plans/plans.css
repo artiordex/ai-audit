@@ -1,0 +1,198 @@
+/*
+=============================================================================
+파일명: plans.css
+경로: src/plans/plans.css
+목적: 사업계획서 작성과 검토 지면 및 인쇄 범위를 정의함
+작성자: AI전략팀
+작성일: 2026-12-26
+수정일: 2026-12-26
+=============================================================================
+*/
+.discover-home main.plans {display:grid;grid-template-columns:minmax(0,1fr);gap:16px;padding:20px 0 56px;color:#192d48}
+.plans a {color:#3454c9;text-decoration:none;font-weight:650}
+.plans a:hover {text-decoration:underline}
+.plans :is(label,legend,p,small,strong,h2,h3,b,summary,section,span,div) {overflow-wrap:anywhere;min-width:0}
+.plans :is(p,summary,label) {font-size:14px}
+.plans summary {font-weight:650;line-height:1.6;color:#3454c9}
+.plans summary::marker {color:#8194d7}
+.plans :is(small,.plan-status span) {font-size:13px;color:#65758c;line-height:1.6}
+.plans :is(input:not([type="checkbox"],[type="radio"]),textarea,select) {display:block;width:100%;min-width:0;max-width:100%;border:1px solid #d7dfec;border-radius:8px;font-size:14px;padding:10px 12px;font-weight:500;background-color:white;color:#172f54}
+.plans select {text-overflow:ellipsis;padding-right:32px}
+.plans .profile-choice select {border:0;font-size:16px;font-weight:700;padding-left:0}
+.plans textarea {resize:vertical;min-height:70px;line-height:1.6}
+.plans :is(input,progress) {accent-color:var(--blue)}
+.plans input:is([type="checkbox"],[type="radio"]) {width:17px;height:17px;min-height:0;flex:none;vertical-align:middle;padding:0;margin:0}
+.plan-filter label {white-space:nowrap;flex:none}
+.plans .error {color:#a62d22;background:#fff3f1;border-radius:8px;padding:10px}
+.plan-panel {border:1px solid #dce4f0;background:white;box-shadow:0 3px 12px #21365906;border-radius:16px;padding:24px;min-width:0}
+.plan-title,.plan-row {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:12px}
+.plan-title h1 {font-size:32px}
+.plan-title a,.plan-row a {font-size:14px}
+.plan-data {padding:13px 20px;background:#f7f9ff}
+.plans summary+.plan-fields {margin-top:16px}
+.plan-fields {display:grid;grid-template-columns:minmax(0,1fr);gap:18px;align-content:start}
+.plan-fields section {border-top:1px solid #e5e9f2;padding-top:16px}
+.plan-filter input[type="search"] {flex:1 1 260px}
+.plan-filter label {display:flex;align-items:center;gap:6px}
+.plan-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.plans fieldset {border:0;padding:0;margin:0;min-width:0}
+.plans legend {font-size:17px;font-weight:700;margin-bottom:12px}
+.plan-choices {display:flex;flex-wrap:wrap;gap:10px}
+.plan-choices label {display:flex;gap:9px;border:1px solid #dce4f0;align-items:center;padding:16px 13px;flex:1 1 170px;border-radius:12px;cursor:pointer;font-weight:650}
+.plan-choices input {flex:none;margin:0}
+.plan-choices small {display:block;margin-top:4px;font-weight:480}
+.plan-choices label:has(:checked) {color:#2b46c3;background:#f0f5ff;border-color:#617bf3}
+.plan-steps {display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px;padding:5px;background:#eff3fb;border-radius:12px;scroll-margin:16px}
+.plan-steps button {font-size:14px;font-weight:650;border-radius:8px;padding:12px 6px;color:#526079;word-break:keep-all}
+.plan-steps button[aria-pressed=true] {background:var(--blue);color:white}
+.plan-tools span {font-weight:650;margin-right:auto}
+.plan-columns {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:16px}
+.plan-fix {text-align:left;color:#536580;background:#f1f5fc;border-radius:8px;padding:12px;line-height:1.65;overflow-wrap:anywhere}
+.plan-fix b {display:block;color:#304bae}
+.plan-preview {position:sticky;top:14px;background:#f6f9ff}
+.plan-preview progress {width:100%;height:8px;margin:10px 0}
+.plan-tip {color:#3454ad;white-space:pre-wrap;margin-bottom:14px}
+.plan-paper {background:white;border:1px solid #dce4f0;border-radius:10px;padding:20px;max-height:65vh;overflow:auto}
+.plan-paper p {white-space:pre-wrap;margin:7px 0;color:#394966}
+.plan-paper h3 {line-height:1.55}
+.plan-paper section+section {padding-top:17px;margin-top:17px;border-top:1px solid #e0e7f3}
+.plan-paper figure {margin:12px 0;break-inside:avoid}
+.plan-paper img {max-width:100%;max-height:370px;object-fit:contain}
+.plan-figure div {display:flex;gap:12px;margin-top:7px}
+.plan-figure span {flex:1;position:relative;background:#eef4ff;padding:9px;font-size:13px;border-radius:8px}
+.plan-figure b {display:block;color:#3856ba}
+.plan-figure span+span:before {content:"→";position:absolute;top:40%;left:-13px}
+.web-plans {display:grid;grid-template-columns:minmax(0,1fr);gap:16px;padding:20px 0 45px;color:#192d48}
+.web-plan-back {display:inline-flex;align-items:center;gap:7px;justify-self:start}
+.web-plan-hero {display:flex;gap:14px;align-items:center;background:#f2f6ff;border-radius:18px;padding:24px}
+.web-plan-hero>span {width:47px;height:47px;display:grid;place-items:center;background:#e2ebff;color:#3d55c9;border-radius:12px;flex:none}
+.web-plan-hero h1 {font-size:30px;margin-bottom:3px}
+.web-plan-hero p,.web-plan-privacy {line-height:1.6}
+.web-plan-privacy {display:flex;gap:8px;align-items:flex-start;font-size:13px;color:#596b87}
+.web-plan-privacy svg {flex:none;margin-top:3px;color:#4b65be}
+.web-plan-meta {display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-size:14px}
+.web-plan-meta span {display:flex;gap:7px;align-items:center;color:#62738c}
+.web-plan-meta b {color:#3654b9}
+.web-draft-context .plan-row {align-items:flex-start}
+.web-draft-context h2 {line-height:1.4;margin-top:5px}
+.web-draft-context .plan-status {padding-top:12px;border-top:1px solid #e5eaf3;align-items:center}
+.web-plan-delete {color:#a63c36}
+.web-plan-actions {display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+.web-plan-confirm {display:grid;gap:10px;padding:13px;background:#fff3f1;border-radius:10px}
+.web-plan-confirm p,.plan-error {color:#954237}
+.web-source-checks {display:grid;gap:10px}
+.web-source-checks p {color:#64748b}
+.web-source-checks label {display:flex;align-items:center;gap:9px;line-height:1.5}
+.web-plan-empty {color:#65758c;text-align:center;padding:30px}
+.web-plan-resume ul {list-style:none;margin:14px 0 0;padding:0;display:grid;gap:9px}
+.web-plan-resume li>button {display:flex;width:100%;text-align:left;align-items:center;justify-content:space-between;gap:12px;border:1px solid #e2e9f3;border-radius:11px;padding:13px 15px;background:#f7f9ff}
+.web-plan-resume li>button:hover {background:#edf2ff;border-color:#c9d5f6}
+.web-plan-resume .resume-notice {display:grid;gap:3px;min-width:0;line-height:1.4}
+.web-plan-resume .resume-notice strong {font-size:15px;color:#253c67}
+.web-plan-resume .resume-action {display:inline-flex;align-items:center;gap:5px;color:#3b56c2;font-size:13px;font-weight:650;flex:none}
+.web-writer-fields {display:grid;grid-template-columns:minmax(0,1fr);gap:16px;min-width:0}
+.plan-saved-time {display:block;margin-top:4px}
+.plan-recovery {display:grid;gap:11px}
+.recovery-heading>div:first-child {display:grid;gap:4px}
+.recovery-heading>div:first-child>span {display:flex;align-items:center;gap:7px;font-size:18px;font-weight:750;color:#263f73}
+.recovery-heading small,.recovery-explanation,.recovery-empty {color:#62738c;font-size:13px;line-height:1.55}
+.recovery-heading .btn,.recovery-actions .btn {gap:6px;align-items:center}
+.recovery-message {padding:10px 12px;background:#f1f5ff;color:#36538d;border-radius:8px}
+.recovery-points {list-style:none;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:7px;padding:0;margin:0}
+.recovery-point {display:flex;justify-content:space-between;gap:9px;align-items:center;width:100%;text-align:left;border:1px solid #e0e6f0;border-radius:10px;background:#f8faff;padding:10px 12px;color:#4b6094}
+.recovery-point>span:first-child {display:grid;gap:2px}
+.recovery-point>span:last-child {font-size:13px;font-weight:650;flex:none}
+.recovery-point[aria-pressed=true] {background:#edf2ff;border-color:#879cf0;color:#304db7}
+.recovery-point small {font-size:12px}
+.recovery-comparison {border:1px solid #e0e5ef;border-radius:11px;min-width:0;padding:12px}
+.recovery-diff-total {display:flex;justify-content:space-between;flex-wrap:wrap;gap:6px;align-items:center;color:#405987}
+.recovery-diff-total span {font-size:13px}
+.recovery-comparison>p {margin-top:8px;color:#5a6d8b}
+.recovery-comparison ul {list-style:none;margin:10px 0 0;padding:0;display:grid;gap:5px;max-height:340px;overflow:auto}
+.recovery-comparison li {border-top:1px solid #e7ecf3;padding-top:5px}
+.recovery-comparison summary {display:flex;gap:9px;cursor:pointer;align-items:flex-start;min-width:0;padding:6px 3px}
+.recovery-change {display:inline-block;font-size:12px;line-height:1.4;border-radius:5px;padding:3px 6px;flex:none;color:#536a91;background:#edf2f8}
+.recovery-change.added {color:#31735c;background:#e6f5ee}
+.recovery-change.changed {color:#8f651d;background:#fff3de}
+.recovery-change.removed {color:#a34737;background:#ffebe6}
+.recovery-values {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin:2px 0 6px}
+.recovery-values>div {background:#f4f7fb;padding:9px;border-radius:7px;min-width:0;max-height:175px;overflow:auto}
+.recovery-values>div>b {color:#425a92;font-size:12px}
+.recovery-values p {margin:4px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;font-size:13px;line-height:1.5}
+.plan-completeness {display:grid;gap:15px}
+.completeness-heading {display:flex;align-items:flex-start;gap:11px}
+.completeness-heading>span {background:#edf1ff;border-radius:11px;color:#425bc8;width:40px;height:40px;display:grid;place-items:center;flex:none}
+.completeness-heading h2 {font-size:20px;margin:0 0 3px}
+.completeness-heading p,.completeness-caption {color:#64748b;line-height:1.5;font-size:13px}
+.completeness-total {display:grid;gap:8px}
+.completeness-total strong {color:#3454c9;font-size:23px}
+.completeness-total span,.completeness-total p {font-size:13px;color:#536884}
+.plan-completeness progress {display:block;width:100%;height:8px;border:0;accent-color:var(--blue)}
+.completeness-next {display:flex;align-items:center;justify-content:space-between;gap:14px;padding:13px 15px;background:#f2f5ff;border:1px solid #e1e8fa;border-radius:12px}
+.completeness-next small,.completeness-next strong {display:block}
+.completeness-next small {color:#6074a0}
+.completeness-next strong {color:#2d477c;margin:3px 0;font-size:15px}
+.completeness-next p {font-size:13px;color:#566984;line-height:1.5}
+.completeness-next>.btn {flex:none}
+.completeness-grid {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:9px;align-items:start}
+.completeness-group {display:grid;gap:7px;padding:13px;border:1px solid #e0e7f1;border-radius:10px}
+.completeness-group>div {display:flex;align-items:flex-start;justify-content:space-between;gap:8px}
+.completeness-group h3 {font-size:14px;line-height:1.35}
+.completeness-group>div>strong {font-size:13px;color:#3b55c1;flex:none}
+.completeness-group p,.completeness-group summary {font-size:12.5px;line-height:1.45;color:#62738f}
+.completeness-group details>p {margin:7px 0;color:#536783}
+.completeness-group details ul {list-style:none;margin:6px 0 0;padding:0;display:grid;gap:6px}
+.completeness-group li>button,.completeness-group li>div {width:100%;text-align:left;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px;align-items:center;background:#f5f7fc;border-radius:8px;padding:9px}
+.completeness-group li>button:hover {background:#eaf0ff}
+.completeness-group li>button .review-state,.completeness-group li>div .review-state {grid-column:1/-1;justify-self:start}
+.completeness-group li strong {display:block;font-size:12.5px;color:#34476c}
+.completeness-group li small {display:block;font-size:12px;line-height:1.45;margin-top:4px}
+.review-state {background:#edf1f7;color:#64748b;border-radius:4px;padding:2px 5px;font-size:11px;font-weight:650}
+.review-state.missing {background:#fff2db;color:#925d1e}
+.review-state.review {background:#fff0ea;color:#a94d35}
+.completeness-done {display:flex;align-items:flex-start;gap:7px;color:#31735e;font-size:13px;line-height:1.5}
+.completeness-done svg {flex:none}
+@media(max-width:900px) {
+  .plan-columns {grid-template-columns:minmax(0,1fr)}
+  .plan-preview {position:static}
+  .plan-steps {grid-template-columns:repeat(4,minmax(0,1fr))}
+  .completeness-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:570px) {
+  .plan-panel {padding:15px}
+  .plan-pair {grid-template-columns:minmax(0,1fr)}
+  .plan-row {gap:9px}
+  .plan-steps {grid-template-columns:repeat(3,minmax(0,1fr))}
+  .plan-steps button {font-size:13px}
+  .plan-paper {padding:12px}
+  .plan-choices label {padding:12px}
+  .plan-title h1 {font-size:26px}
+  .web-plan-hero {padding:17px;align-items:flex-start}
+  .web-plan-hero h1 {font-size:24px}
+  .web-plan-hero>span {width:36px;height:36px}
+  .web-plan-meta {font-size:13px}
+  .web-plan-privacy {font-size:12.5px}
+  .web-plan-resume li>button {padding:12px;gap:7px}
+  .web-plan-resume .resume-notice strong {font-size:14px}
+  .web-plan-resume .resume-action {font-size:12px}
+  .recovery-points,.recovery-values {grid-template-columns:minmax(0,1fr)}
+  .recovery-heading>div:first-child>span {font-size:16px}
+  .recovery-heading .btn {min-height:34px;font-size:12px}
+  .recovery-diff-total span {font-size:12px}
+  .plan-completeness {gap:12px}
+  .completeness-heading h2 {font-size:18px}
+  .completeness-heading>span {width:34px;height:34px}
+  .completeness-grid {grid-template-columns:repeat(2,minmax(0,1fr));gap:7px}
+  .completeness-group {padding:9px}
+  .completeness-group h3 {font-size:13px}
+  .completeness-group>div {flex-wrap:wrap;gap:4px}
+  .completeness-group li>button,.completeness-group li>div {grid-template-columns:minmax(0,1fr);padding:7px}
+  .completeness-group li>button svg {display:none}
+  .completeness-next {align-items:flex-start;flex-wrap:wrap;padding:11px}
+}
+@media print {
+  .discover-home:has(main.plans) .home-top,main.plans>:not(.plan-columns),main.plans .plan-columns>:not(.plan-preview),main.plans .plan-preview>:not(.plan-paper),body:has(main.plans) .toast {display:none!important}
+  .discover-home main.plans,main.plans .plan-columns,main.plans .plan-panel.plan-preview,main.plans .plan-paper {display:block;width:100%;max-height:none;overflow:visible;position:static;margin:0;padding:0;background:white;box-shadow:none;border:0}
+  main.plans .plan-paper h3 {break-after:avoid}
+  main.plans .plan-paper p {font-size:11pt}
+}

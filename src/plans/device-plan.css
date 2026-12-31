@@ -1,0 +1,26 @@
+.device-plan-status,.device-plan-list {border:1px solid #dce5f4;border-radius:12px;padding:12px 15px;min-width:0;overflow-wrap:anywhere;background:#f7f9ff}
+.device-plan-status h3,.device-plan-heading h2 {display:flex;align-items:center;gap:7px;color:#3453ae;font-size:15px}
+.device-plan-status>p,.device-plan-list>p {font-size:12px;color:#64748b;line-height:1.5;margin-top:8px}
+.device-plan-record {display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:9px;min-width:0}
+.device-plan-details {display:grid;gap:3px;flex:1 1 200px;min-width:0}
+.device-plan-status .device-plan-details {margin-top:8px}
+.device-plan-details>small,.device-plan-meta small {font-size:12px;color:#697a96;line-height:1.45}
+.device-plan-details>strong {font-size:13px;color:#334a77;line-height:1.5}
+.device-plan-meta {display:flex;flex-wrap:wrap;gap:5px 10px}
+.device-plan-meta b {color:#5369bc}
+.device-plan-record[data-plan-device-state="invalid"] strong,.device-plan-record[data-plan-device-state="unavailable"] strong {color:#92512e}
+.device-plan-action,.device-plan-heading>a,.device-plan-view-all {display:inline-flex;gap:5px;align-items:center;color:#3451b9;font-weight:650;text-decoration:none;font-size:13px;flex:none}
+.device-plan-action:hover,.device-plan-heading>a:hover,.device-plan-view-all:hover {text-decoration:underline}
+.device-plan-action svg {flex:none}
+.device-plan-heading {display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.device-plan-list {margin-top:18px;padding:17px;background:white}
+.device-plan-list ul {list-style:none;padding:0;margin:12px 0 0;display:grid;gap:11px}
+.device-plan-list li {border-top:1px solid #e4eaf3;padding:10px 0 0;min-width:0}
+.device-plan-list li h3 {font-size:13px;line-height:1.5;color:#334968;margin-bottom:5px}
+.device-plan-view-all {margin-top:12px}
+@media(max-width:540px) {
+  .device-plan-status,.device-plan-list {padding:11px}
+  .device-plan-details {flex-basis:165px}
+  .device-plan-action {font-size:12px}
+  .device-plan-heading h2 {font-size:14px}
+}

@@ -1,0 +1,86 @@
+import assert from 'node:assert/strict'
+
+// Call with the isolated member's current public draft open after guide setup.
+// The synthetic draft's fields and recovery list are returned to their initial state.
+export async function verifyPlanRecovery(page){
+  const panel=page.getByRole('region',{name:'초안 저장 및 복원',exact:true})
+  const source=page.locator('.web-source-checks [data-plan-check="0"]')
+  const title=page.locator('[data-answer="title"]')
+  const button=name=>panel.getByRole('button',{name,exact:true})
+  const point=()=>panel.getByRole('button',{name:/^복원 지점 \d+ 비교$/})
+  const prior=()=>button('복원·재작성 직전 초안 비교')
+  const saved=()=>page.getByText('이 기기에 자동 저장됨',{exact:true}).waitFor()
+  const finished=message=>panel.getByText(message,{exact:true}).waitFor()
+  const baseline=await title.inputValue()
+  const sourceBaseline=await source.isChecked()
+  const first='합성 복원 초안 A'
+  const second='합성 복원 초안 B'
+  assert.equal(await panel.locator('[data-point-id]').count(),0)
+  await page.locator('.plan-saved-time time').waitFor()
+
+  await title.fill(first)
+  await saved()
+  await button('복원 지점 저장').click()
+  await finished('복원 지점을 저장했습니다.')
+  await point().waitFor()
+  assert.ok(await point().locator('time').getAttribute('datetime'))
+
+  await title.fill(second)
+  await source.setChecked(!sourceBaseline)
+  await saved()
+  await point().click()
+  const compare=panel.getByRole('region',{name:'변경 항목 비교',exact:true})
+  const changedTitle=compare.locator('[data-plan-change="title"][data-change-type="changed"]')
+  await changedTitle.waitFor()
+  assert.equal(await compare.locator('[data-plan-change="check-0"]').count(),1)
+  await changedTitle.locator('summary').click()
+  assert.ok(await changedTitle.locator('.recovery-values').evaluate((el,values)=>
+    values.every(value=>el.textContent.includes(value)),[first,second]))
+
+  await button('이 시점으로 되돌리기').click()
+  const confirmation=()=>panel.getByRole('group',{name:'복원 작업 확인',exact:true})
+  await confirmation().getByRole('button',{name:'취소',exact:true}).click()
+  assert.ok(await title.inputValue()===second)
+  await button('이 시점으로 되돌리기').click()
+  await confirmation().getByRole('button',{name:'되돌리기 확인'}).click()
+  await finished('선택한 시점으로 되돌렸습니다.')
+  assert.ok(await title.inputValue()===first)
+  assert.equal(await source.isChecked(),sourceBaseline)
+  await page.reload()
+  await prior().waitFor()
+  assert.ok(await title.inputValue()===first)
+  await prior().click()
+  await button('이 시점으로 되돌리기').click()
+  await button('되돌리기 확인').click()
+  await finished('선택한 시점으로 되돌렸습니다.')
+  assert.ok(await title.inputValue()===second)
+  assert.equal(await source.isChecked(),!sourceBaseline)
+
+  // Restart retains both the explicitly saved point and the immediately prior plan.
+  await button('초안 다시 시작').click()
+  await button('다시 작성 확인').click()
+  await page.getByRole('button',{name:'맞춤 작성 시작',exact:true}).waitFor()
+  assert.equal(await title.count(),0)
+  assert.equal(await source.isChecked(),false)
+  await prior().click()
+  await button('이 시점으로 되돌리기').click()
+  await button('되돌리기 확인').click()
+  await finished('선택한 시점으로 되돌렸습니다.')
+  assert.ok(await title.inputValue()===second)
+  assert.equal(await source.isChecked(),!sourceBaseline)
+
+  // Individual deletion preserves the current draft, and the two points are independent.
+  await point().click()
+  await button('선택한 복원 지점 삭제').click()
+  await button('복원 지점 삭제 확인').click()
+  await point().waitFor({state:'detached'})
+  assert.ok(await title.inputValue()===second)
+  await prior().click()
+  await button('선택한 복원 지점 삭제').click()
+  await button('복원 지점 삭제 확인').click()
+  await prior().waitFor({state:'detached'})
+  await title.fill(baseline)
+  await source.setChecked(sourceBaseline)
+  await saved()
+  assert.ok(await page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth),'recovery controls mobile overflow')
+}

@@ -1,0 +1,76 @@
+.application-readiness {
+  padding:16px;
+  display:grid;
+  gap:9px;
+  min-width:0;
+  margin-top:12px;
+  background:#f6f8fd;
+  border:1px solid #dfe6f4;
+  border-radius:13px;
+  overflow-wrap:anywhere;
+}
+.readiness-heading {display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:7px}
+.readiness-heading h3 {font-size:15px;color:#344b77}
+.readiness-heading .readiness-count {font-size:13px;font-weight:680;color:#4258ac}
+.application-readiness .readiness-note {font-size:12.5px;line-height:1.6;color:#596981;margin:0}
+.readiness-pending {display:grid;gap:6px;margin:3px 0}
+.readiness-pending h4 {font-size:13px;color:#3f557a;margin:0}
+.readiness-pending ul {display:grid;gap:5px;padding:0;margin:0;list-style:none}
+.readiness-pending button {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  padding:8px 11px;
+  border:1px solid #dce4f0;
+  border-radius:8px;
+  width:100%;
+  min-height:38px;
+  background:white;
+  color:#405779;
+  font:inherit;
+  font-size:13px;
+  line-height:1.5;
+  text-align:left;
+  white-space:normal;
+}
+.readiness-pending button:hover {background:#eef2ff;border-color:#a8b9e6;color:#3654b5}
+.readiness-pending button svg {flex:none;color:#536dc0}
+.readiness-pending p {display:flex;align-items:center;gap:5px;font-size:12px;color:#61708a;margin:0}
+.application-readiness .readiness-empty {font-size:13px;color:#415a7b;line-height:1.6;margin:2px 0}
+.readiness-followup {
+  display:flex;
+  align-items:center;
+  gap:7px;
+  flex-wrap:wrap;
+  padding-top:9px;
+  border-top:1px solid #dfe6f4;
+  color:#566a89;
+}
+.readiness-followup p {flex:1 1 160px;font-size:13px;margin:0}
+.readiness-followup .readiness-overdue {color:#9f4c20}
+.readiness-followup button {font-size:12.5px;font-weight:650;color:#3655b5;padding:7px 2px}
+.readiness-followup button:hover {text-decoration:underline}
+.readiness-attention,.award-summary {
+  display:flex;gap:5px 10px;align-items:center;flex-wrap:wrap;
+  border-radius:9px;padding:8px 12px;background:white;
+  font-size:13px;line-height:1.55;overflow-wrap:anywhere;
+}
+.award-summary {margin:10px 0;background:#f2f5fd}
+.application-readiness .readiness-attention p,.impact-detail .award-summary p {
+  font-size:13px;margin:0;flex:1 1 176px;color:#435775
+}
+.application-readiness .readiness-deadline,.impact-detail .award-summary strong {
+  color:#914719;font-size:13px;line-height:1.6;margin:0
+}
+.readiness-attention button,.award-summary button {
+  display:flex;align-items:center;gap:3px;text-align:left;min-height:36px;
+  color:#3251b1;font-weight:660;font-size:13px;line-height:1.5;white-space:normal
+}
+.award-summary button svg {flex:none}
+.readiness-attention button:hover,.award-summary button:hover {text-decoration:underline}
+.checklist input[type=checkbox]:focus-visible {outline:3px solid #6382ec;outline-offset:4px}
+@media(max-width:480px) {
+  .application-readiness {padding:12px}
+  .readiness-followup {gap:5px}
+}
